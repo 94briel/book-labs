@@ -1,0 +1,155 @@
+@orders = http://localhost:8001
+@payments = http://localhost:8002
+@inventory = http://localhost:8003
+@shipping = http://localhost:8004
+@cluster = http://localhost:8080
+
+### Stock, expecting 12 TVs, 30 phones, and 55 Chromecasts before any order
+GET {{inventory}}/stock
+
+### An orchestrated order, expecting a 201 and a CONFIRMED order
+POST {{orders}}/orders
+Content-Type: application/json
+
+{
+  "item": "tv",
+  "quantity": 1
+}
+
+### The shipment booked for order 1001
+GET {{shipping}}/shipments/1001
+
+### Three TVs, over the card limit, expecting a 402 and a released reservation
+POST {{orders}}/orders
+Content-Type: application/json
+
+{
+  "item": "tv",
+  "quantity": 3
+}
+
+### The drill, switching shipping into degraded mode
+POST {{shipping}}/simulate/degrade
+
+### Two phones while shipping is down, expecting a 503 and two compensations
+POST {{orders}}/orders
+Content-Type: application/json
+
+{
+  "item": "phone",
+  "quantity": 2
+}
+
+### A choreographed order, expecting a 202 and a Location
+# @name asyncOrder
+POST {{orders}}/orders/async
+Content-Type: application/json
+
+{
+  "item": "chromecast",
+  "quantity": 2
+}
+
+### The order behind the Location of the last choreographed order
+GET {{orders}}{{asyncOrder.response.headers.Location}}
+
+### Three TVs, choreographed, expecting a 202 now and a cancellation later
+# @name asyncDecline
+POST {{orders}}/orders/async
+Content-Type: application/json
+
+{
+  "item": "tv",
+  "quantity": 3
+}
+
+### The order behind the Location of the choreographed decline
+GET {{orders}}{{asyncDecline.response.headers.Location}}
+
+### The shipment of the last choreographed order, with its label once printed
+GET {{shipping}}/shipments/{{asyncOrder.response.body.$.id}}
+
+### Unsettled payments, expecting a count that grows until a settlement runs
+GET {{payments}}/payments
+
+### The nightly settlement as a function, invoked with a scheduled event
+POST http://localhost:9100/2015-03-31/functions/function/invocations
+Content-Type: application/json
+
+{
+  "version": "0",
+  "id": "4e9b1b3c-6b2f-4a3e-9d4c-2f1f8a7c5d10",
+  "detail-type": "Scheduled Event",
+  "source": "aws.events",
+  "account": "123456789012",
+  "time": "2026-12-03T02:00:00Z",
+  "region": "us-east-1",
+  "resources": ["arn:aws:events:us-east-1:123456789012:rule/nightly-settlement"],
+  "detail": {}
+}
+
+### A choreographed order that brings its own correlation ID; send it once
+POST {{orders}}/orders/async
+Content-Type: application/json
+X-Correlation-ID: trace-first-order
+
+{
+  "item": "chromecast",
+  "quantity": 2
+}
+
+### Drill: the next two requests to payments fail with a 503
+POST {{payments}}/simulate/flaky?failures=2
+
+### Drill: the next payments response arrives 1.5 seconds after the work is done
+POST {{payments}}/simulate/slow?seconds=1.5&count=1
+
+### Drill: switch payments into degraded mode
+POST {{payments}}/simulate/degrade
+
+### Drill: switch every payments drill off
+POST {{payments}}/simulate/recover
+
+### Payments telemetry, whose requests_observed counts the calls that reached payments
+GET {{payments}}/telemetry
+
+### The integrated run: an orchestrated order that will need retries
+POST {{orders}}/orders
+Content-Type: application/json
+X-Correlation-ID: trace-retried
+
+{
+  "item": "phone",
+  "quantity": 1
+}
+
+### The integrated run: an orchestrated order that meets an open circuit
+POST {{orders}}/orders
+Content-Type: application/json
+X-Correlation-ID: trace-fast-fail
+
+{
+  "item": "phone",
+  "quantity": 1
+}
+
+### Drill: freeze payments, which then answers nothing, its health checks included
+POST {{payments}}/simulate/freeze
+
+### The orders that the cluster's orders pod remembers
+GET {{cluster}}/orders
+
+### An orchestrated order on the cluster, through the node port
+POST {{cluster}}/orders
+Content-Type: application/json
+
+{
+  "item": "phone",
+  "quantity": 1
+}
+
+### Drill: switch inventory into degraded mode, which makes it report not ready
+POST {{inventory}}/simulate/degrade
+
+### Drill: switch every inventory drill off
+POST {{inventory}}/simulate/recover

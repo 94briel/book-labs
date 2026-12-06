@@ -1,0 +1,21 @@
+global:
+  scrape_interval: 5s
+  evaluation_interval: 15s
+
+rule_files: [alerts.yml]
+
+alerting:
+  alertmanagers:
+    - static_configs:
+        - targets: ["alertmanager:9093"]
+
+scrape_configs:
+  - job_name: fleet
+    static_configs:
+      - targets: ["orders:8000", "payments:8000", "inventory:8000", "shipping:8000"]
+  - job_name: staging
+    dns_sd_configs:
+      - names: ["payments-staging"]
+        type: A
+        port: 8000
+        refresh_interval: 5s

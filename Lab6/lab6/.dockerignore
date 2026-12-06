@@ -1,0 +1,9 @@
+.venv
+**/__pycache__
+*.http
+agent.py
+guards.py
+Dockerfile
+.dockerignore
+docker-compose.yml
+prometheus.yml

@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Products API Consumer</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            max-width: 800px;
+            margin: 50px auto;
+        }
+        pre {
+            background: #f4f4f4;
+            border: 1px solid #ddd;
+            border-radius: 5px;
+            padding: 20px;
+        }
+    </style>
+</head>
+<body>
+    <h1>Products API Consumer</h1>
+    <p>This page fetches the catalog from the Next.js service.</p>
+    <pre id="output">Loading...</pre>
+
+    <script>
+        const output = document.getElementById('output')
+
+        fetch('http://localhost:3000/api/v3/products')
+            .then((response) => {
+                if (!response.ok) {
+                    throw new Error(`The service answered ${response.status}`)
+                }
+                return response.json()
+            })
+            .then((data) => {
+                output.textContent = JSON.stringify(data, null, 2)
+            })
+            .catch((error) => {
+                output.textContent = `Request failed: ${error.message}. The console has the details.`
+            })
+    </script>
+</body>
+</html>

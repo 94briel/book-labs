@@ -1,0 +1,9 @@
+**/__pycache__
+*.http
+Dockerfile
+Dockerfile.lambda
+.dockerignore
+docker-compose.yml
+prometheus.yml
+kind-config.yaml
+k8s
