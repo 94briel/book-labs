@@ -1,0 +1,21 @@
+# k8s/settle-cronjob.yaml
+apiVersion: batch/v1
+kind: CronJob
+metadata:
+  name: settle-payments
+spec:
+  schedule: "0 2 * * *"
+  timeZone: Etc/UTC
+  concurrencyPolicy: Forbid
+  jobTemplate:
+    spec:
+      backoffLimit: 2
+      template:
+        spec:
+          restartPolicy: Never
+          containers:
+            - name: settle
+              image: order-fleet:2.0.0
+              command: ["python", "-m", "services.settle"]
+              env:
+                - { name: PAYMENTS_URL, value: "http://payments:8000" }

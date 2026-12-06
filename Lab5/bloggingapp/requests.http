@@ -1,0 +1,25 @@
+### A read, travelling as a POST, expecting a 200
+POST http://localhost:4000/
+Content-Type: application/json
+
+{
+  "query": "query { people { id name } }"
+}
+
+### A write, travelling as the same POST to the same address, expecting a 200
+POST http://localhost:4000/
+Content-Type: application/json
+
+{
+  "query": "mutation($id: ID!, $changes: UpdatePersonInput!) { updatePerson(id: $id, changes: $changes) { name age } }",
+  "variables": { "id": "1", "changes": { "age": 48 } }
+}
+
+### A write that must fail, still expecting a 200
+POST http://localhost:4000/
+Content-Type: application/json
+
+{
+  "query": "mutation($id: ID!, $changes: UpdatePersonInput!) { updatePerson(id: $id, changes: $changes) { name } }",
+  "variables": { "id": "99", "changes": { "name": "Nobody" } }
+}

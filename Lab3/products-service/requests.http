@@ -1,0 +1,21 @@
+### Create a product
+POST http://localhost:3000/api/products
+Content-Type: application/json
+
+{
+  "name": "Laptop",
+  "description": "High-performance laptop",
+  "price": 1299.99
+}
+### Replace a product
+PUT http://localhost:3000/api/products/1
+Content-Type: application/json
+
+{
+  "name": "TV",
+  "description": "Same TV, new price",
+  "price": 549.99
+}
+### Remove a product
+DELETE http://localhost:3000/api/products/2
+  

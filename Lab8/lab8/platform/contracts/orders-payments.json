@@ -1,0 +1,22 @@
+{
+  "consumer": "orders",
+  "provider": "payments",
+  "interactions": [
+    {
+      "description": "a capture with the order's idempotency key, whose payment id orders keeps",
+      "request": {"method": "POST", "path": "/payments", "headers": {"Idempotency-Key": "contract-capture"},
+                  "body": {"order_id": 999001, "amount": 39.0}},
+      "response": {"status": 201, "reads": {"id": "integer"}}
+    },
+    {
+      "description": "a charge over the card limit, whose reason orders records on the cancelled order",
+      "request": {"method": "POST", "path": "/payments", "body": {"order_id": 999002, "amount": 1497.0}},
+      "response": {"status": 402, "reads": {"detail": "string"}}
+    },
+    {
+      "description": "the refund that compensates the first capture, of which orders reads only the status",
+      "request": {"method": "POST", "path": "/refunds", "body": {"payment_id": "{id}"}},
+      "response": {"status": 200, "reads": {}}
+    }
+  ]
+}

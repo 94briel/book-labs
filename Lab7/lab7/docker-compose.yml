@@ -1,0 +1,146 @@
+# docker-compose.yml
+name: order-fleet
+
+services:
+  orders:
+    build: .
+    command: ["uvicorn", "services.orders:app", "--host", "0.0.0.0", "--port", "8000", "--no-access-log"]
+    environment:
+      SERVICE_NAME: orders
+      INVENTORY_URL: http://inventory:8000
+      PAYMENTS_URL: http://payments:8000
+      SHIPPING_URL: http://shipping:8000
+      AMQP_URL: amqp://store:store@rabbitmq:5672/
+    ports: ["127.0.0.1:8001:8000"]
+    depends_on:
+      rabbitmq:
+        condition: service_healthy
+
+  payments:
+    build: .
+    command: ["uvicorn", "services.payments:app", "--host", "0.0.0.0", "--port", "8000", "--no-access-log"]
+    environment:
+      SERVICE_NAME: payments
+      AMQP_URL: amqp://store:store@rabbitmq:5672/
+    ports: ["127.0.0.1:8002:8000"]
+    depends_on:
+      rabbitmq:
+        condition: service_healthy
+
+  inventory:
+    build: .
+    command: ["uvicorn", "services.inventory:app", "--host", "0.0.0.0", "--port", "8000", "--no-access-log"]
+    environment:
+      SERVICE_NAME: inventory
+      AMQP_URL: amqp://store:store@rabbitmq:5672/
+    ports: ["127.0.0.1:8003:8000"]
+    depends_on:
+      rabbitmq:
+        condition: service_healthy
+
+  shipping:
+    build: .
+    command: ["uvicorn", "services.shipping:app", "--host", "0.0.0.0", "--port", "8000", "--no-access-log"]
+    environment:
+      SERVICE_NAME: shipping
+      AMQP_URL: amqp://store:store@rabbitmq:5672/
+    ports: ["127.0.0.1:8004:8000"]
+    depends_on:
+      rabbitmq:
+        condition: service_healthy
+
+  traffic:
+    build: .
+    command: ["python", "traffic.py"]
+    depends_on: [orders, payments]
+
+  rabbitmq:
+    image: rabbitmq:4.4.1-management
+    hostname: rabbitmq
+    environment:
+      RABBITMQ_DEFAULT_USER: store
+      RABBITMQ_DEFAULT_PASS: store
+    ports: ["127.0.0.1:15672:15672"]
+    volumes:
+      - rabbitmq-data:/var/lib/rabbitmq
+    healthcheck:
+      test: ["CMD", "bash", "-c", "echo > /dev/tcp/127.0.0.1/5672"]
+      interval: 5s
+      timeout: 3s
+      retries: 20
+
+  prometheus:
+    image: prom/prometheus:v3.13.5
+    volumes:
+      - ./prometheus.yml:/etc/prometheus/prometheus.yml:ro
+    ports: ["127.0.0.1:9090:9090"]
+
+  label-worker:
+    build: .
+    command: ["python", "-m", "services.label_worker"]
+    environment:
+      SERVICE_NAME: label-worker
+      SHIPPING_URL: http://shipping:8000
+      AMQP_URL: amqp://store:store@rabbitmq:5672/
+    depends_on:
+      rabbitmq:
+        condition: service_healthy
+
+  burst:
+    build: .
+    entrypoint: ["python", "burst.py"]
+    environment:
+      ORDERS_URL: http://orders:8000
+    profiles: [tools]
+
+  redpanda:
+    image: redpandadata/redpanda:v26.3.1
+    command: ["redpanda", "start", "--mode", "dev-container", "--smp", "1", "--memory", "1G",
+              "--kafka-addr", "0.0.0.0:9092", "--advertise-kafka-addr", "redpanda:9092"]
+    volumes:
+      - redpanda-data:/var/lib/redpanda/data
+    healthcheck:
+      test: ["CMD-SHELL", "rpk cluster health | grep -E 'Healthy:.+true'"]
+      interval: 5s
+      timeout: 5s
+      retries: 20
+
+  recorder:
+    build: .
+    command: ["python", "-m", "services.recorder"]
+    environment:
+      SERVICE_NAME: recorder
+      AMQP_URL: amqp://store:store@rabbitmq:5672/
+      KAFKA_URL: redpanda:9092
+    depends_on:
+      rabbitmq:
+        condition: service_healthy
+      redpanda:
+        condition: service_healthy
+
+  sales-report:
+    build: .
+    entrypoint: ["python", "-m", "services.sales_report"]
+    environment:
+      KAFKA_URL: redpanda:9092
+    profiles: [tools]
+
+  settle:
+    build: .
+    command: ["python", "-m", "services.settle"]
+    environment:
+      PAYMENTS_URL: http://payments:8000
+    profiles: [batch]
+
+  settle-fn:
+    build:
+      context: .
+      dockerfile: Dockerfile.lambda
+    environment:
+      PAYMENTS_URL: http://payments:8000
+    ports: ["127.0.0.1:9100:8080"]
+    profiles: [faas]
+
+volumes:
+  rabbitmq-data:
+  redpanda-data:

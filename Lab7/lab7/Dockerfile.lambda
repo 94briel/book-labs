@@ -1,0 +1,4 @@
+# Dockerfile.lambda
+FROM public.ecr.aws/lambda/python:3.13
+COPY services/settle.py ${LAMBDA_TASK_ROOT}/
+CMD ["settle.handler"]

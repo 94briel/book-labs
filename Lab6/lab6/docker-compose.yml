@@ -1,0 +1,49 @@
+# docker-compose.yml
+name: incident-fleet
+
+services:
+  orders:
+    build: .
+    command: ["uvicorn", "services.orders:app", "--host", "0.0.0.0", "--port", "8000"]
+    environment:
+      SERVICE_NAME: orders
+    ports: ["127.0.0.1:8001:8000"]
+
+  payments:
+    build: .
+    command: ["uvicorn", "services.payments:app", "--host", "0.0.0.0", "--port", "8000"]
+    environment:
+      SERVICE_NAME: payments
+    ports: ["127.0.0.1:8002:8000"]
+
+  traffic:
+    build: .
+    command: ["python", "traffic.py"]
+    depends_on: [orders, payments]
+
+  prometheus:
+    image: prom/prometheus:v3.13.5
+    volumes:
+      - ./prometheus.yml:/etc/prometheus/prometheus.yml:ro
+    ports: ["127.0.0.1:9090:9090"]
+
+  mcp-server:
+    build: .
+    command: ["python", "mcp_server.py"]
+    environment:
+      ORDERS_URL: http://orders:8000
+      PAYMENTS_URL: http://payments:8000
+      PROMETHEUS_URL: http://prometheus:9090
+      CONTROL_PLANE_URL: http://control-plane:8088
+    ports: ["127.0.0.1:8000:8000"]
+    depends_on: [orders, payments, prometheus]
+
+  control-plane:
+    build: .
+    command: ["uvicorn", "control_plane:app", "--host", "0.0.0.0", "--port", "8088"]
+    user: root
+    environment:
+      COMPOSE_PROJECT: incident-fleet
+      ALLOWED_SERVICES: orders,payments
+    volumes:
+      - /var/run/docker.sock:/var/run/docker.sock

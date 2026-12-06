@@ -1,0 +1,13 @@
+groups:
+  - name: payments
+    rules:
+      - alert: CaptureErrorRateHigh
+        expr: |
+          sum(rate(fleet_requests_total{job="fleet", service="payments", method="POST", status=~"5.."}[1m]))
+            / sum(rate(fleet_requests_total{job="fleet", service="payments", method="POST"}[1m])) > 0.05
+        for: 1m
+        labels:
+          service: payments
+          severity: page
+        annotations:
+          summary: More than 5 % of payment captures have failed for a minute

@@ -1,0 +1,359 @@
+name: lab8
+
+services:
+  orders:
+    image: order-fleet:${ORDERS_VERSION:-2.0.0}
+    command: ["uvicorn", "services.orders:app", "--host", "0.0.0.0", "--port", "8000", "--no-access-log"]
+    environment:
+      SERVICE_NAME: orders
+      INVENTORY_URL: http://inventory:8000
+      PAYMENTS_URL: http://payments:8000
+      SHIPPING_URL: http://shipping:8000
+      AMQP_URL: amqp://store:store@rabbitmq:5672/
+    ports: ["127.0.0.1:8001:8000"]
+    depends_on:
+      rabbitmq:
+        condition: service_healthy
+
+  payments:
+    image: order-fleet:${PAYMENTS_VERSION:-2.0.0}
+    command: ["uvicorn", "services.payments:app", "--host", "0.0.0.0", "--port", "8000", "--no-access-log"]
+    environment:
+      SERVICE_NAME: payments
+      AMQP_URL: amqp://store:store@rabbitmq:5672/
+      CARD_NETWORK_URL: http://card-network:8000
+    volumes:
+      - payments-data:/data
+    ports: ["127.0.0.1:8002:8000"]
+    depends_on:
+      rabbitmq:
+        condition: service_healthy
+      card-network:
+        condition: service_started
+    healthcheck:
+      test: ["CMD", "python", "-c", "import urllib.request; urllib.request.urlopen('http://127.0.0.1:8000/health', timeout=2)"]
+      interval: 5s
+      timeout: 3s
+      retries: 3
+
+  inventory:
+    image: order-fleet:2.0.0
+    command: ["uvicorn", "services.inventory:app", "--host", "0.0.0.0", "--port", "8000", "--no-access-log"]
+    environment:
+      SERVICE_NAME: inventory
+      AMQP_URL: amqp://store:store@rabbitmq:5672/
+    ports: ["127.0.0.1:8003:8000"]
+    depends_on:
+      rabbitmq:
+        condition: service_healthy
+
+  shipping:
+    image: order-fleet:2.0.0
+    command: ["uvicorn", "services.shipping:app", "--host", "0.0.0.0", "--port", "8000", "--no-access-log"]
+    environment:
+      SERVICE_NAME: shipping
+      AMQP_URL: amqp://store:store@rabbitmq:5672/
+    ports: ["127.0.0.1:8004:8000"]
+    depends_on:
+      rabbitmq:
+        condition: service_healthy
+
+  traffic:
+    image: order-fleet:2.0.0
+    command: ["python", "traffic.py"]
+    depends_on: [orders, payments]
+
+  rabbitmq:
+    image: rabbitmq:4.4.1-management
+    hostname: rabbitmq
+    environment:
+      RABBITMQ_DEFAULT_USER: store
+      RABBITMQ_DEFAULT_PASS: store
+    ports: ["127.0.0.1:15672:15672"]
+    volumes:
+      - rabbitmq-data:/var/lib/rabbitmq
+    healthcheck:
+      test: ["CMD", "bash", "-c", "echo > /dev/tcp/127.0.0.1/5672"]
+      interval: 5s
+      timeout: 3s
+      retries: 20
+
+  redpanda:
+    image: redpandadata/redpanda:v26.3.1
+    command: ["redpanda", "start", "--mode", "dev-container", "--smp", "1", "--memory", "1G",
+              "--kafka-addr", "0.0.0.0:9092", "--advertise-kafka-addr", "redpanda:9092"]
+    volumes:
+      - redpanda-data:/var/lib/redpanda/data
+    healthcheck:
+      test: ["CMD-SHELL", "rpk cluster health | grep -E 'Healthy:.+true'"]
+      interval: 5s
+      timeout: 5s
+      retries: 20
+
+  settle:
+    image: order-fleet:2.0.0
+    command: ["python", "-m", "services.settle"]
+    environment:
+      PAYMENTS_URL: http://payments:8000
+    profiles: [batch]
+
+  card-network:
+    build: platform
+    command: ["uvicorn", "card_network:app", "--host", "0.0.0.0", "--port", "8000", "--no-access-log"]
+
+  prometheus:
+    image: prom/prometheus:v3.13.5
+    volumes:
+      - ./prometheus/prometheus.yml:/etc/prometheus/prometheus.yml:ro
+      - ./prometheus/alerts.yml:/etc/prometheus/alerts.yml:ro
+    ports: ["127.0.0.1:9090:9090"]
+
+  alertmanager:
+    image: prom/alertmanager:v0.29.0
+    volumes:
+      - ./alertmanager/alertmanager.yml:/etc/alertmanager/alertmanager.yml:ro
+    ports: ["127.0.0.1:9093:9093"]
+
+  mcp-server:
+    build: platform
+    command: ["python", "mcp_server.py"]
+    environment:
+      ORDERS_URL: http://orders:8000
+      PAYMENTS_URL: http://payments:8000
+      PROMETHEUS_URL: http://prometheus:9090
+      CONTROL_PLANE_URL: http://control-plane:8088
+    ports: ["127.0.0.1:8000:8000"]
+    depends_on: [orders, payments, prometheus]
+
+  control-plane:
+    build: platform
+    command: ["uvicorn", "control_plane:app", "--host", "0.0.0.0", "--port", "8088"]
+    user: root
+    environment:
+      ALLOWED_SERVICES: orders,payments
+      ACTION_TOKEN: ${ACTION_TOKEN:?create .env with an ACTION_TOKEN first}
+    volumes:
+      - /var/run/docker.sock:/var/run/docker.sock
+      - ./docker-compose.yml:/fleet/docker-compose.yml:ro
+      - control-plane-data:/data
+    depends_on:
+      postgres:
+        condition: service_healthy
+
+  postgres:
+    image: pgvector/pgvector:pg17
+    environment:
+      POSTGRES_USER: platform
+      POSTGRES_PASSWORD: ${OWNER_PASSWORD}
+      POSTGRES_DB: platform
+    volumes:
+      - postgres-data:/var/lib/postgresql/data
+      - ./platform/schema.sql:/docker-entrypoint-initdb.d/schema.sql:ro
+      - ./platform/compliance.sql:/docker-entrypoint-initdb.d/zz-compliance.sql:ro
+    healthcheck:
+      test: ["CMD", "pg_isready", "-U", "platform"]
+      interval: 5s
+      timeout: 3s
+      retries: 20
+
+  keys:
+    build: platform
+    command: ["python", "keys.py"]
+    user: root
+    volumes:
+      - agent-keys:/keys
+
+  registry:
+    build: platform
+    command: ["uvicorn", "registry:app", "--host", "0.0.0.0", "--port", "8000", "--no-access-log"]
+    ports: ["127.0.0.1:8010:8000"]
+
+  payments-agents:
+    build: platform
+    command: ["python", "payments_agents.py"]
+    environment:
+      AGENT_HOST: payments-agents
+      OLLAMA_HOST: http://host.docker.internal:11434
+    extra_hosts: ["host.docker.internal:host-gateway"]
+    volumes:
+      - agent-keys:/keys:ro
+    depends_on:
+      keys:
+        condition: service_completed_successfully
+      registry:
+        condition: service_started
+
+  review-agents:
+    build: platform
+    command: ["python", "review_agents.py"]
+    environment:
+      AGENT_HOST: review-agents
+      OLLAMA_HOST: http://host.docker.internal:11434
+    extra_hosts: ["host.docker.internal:host-gateway"]
+    volumes:
+      - agent-keys:/keys:ro
+    depends_on:
+      keys:
+        condition: service_completed_successfully
+      registry:
+        condition: service_started
+
+  monitoring-loop:
+    build: platform
+    command: ["uvicorn", "monitoring_loop:app", "--host", "0.0.0.0", "--port", "8000", "--no-access-log"]
+    depends_on:
+      postgres:
+        condition: service_healthy
+
+  lead-agent:
+    build: platform
+    command: ["python", "lead_agent.py"]
+    restart: unless-stopped
+    environment:
+      OLLAMA_HOST: http://host.docker.internal:11434
+    extra_hosts: ["host.docker.internal:host-gateway"]
+    volumes:
+      - agent-keys:/keys:ro
+    depends_on:
+      postgres:
+        condition: service_healthy
+      keys:
+        condition: service_completed_successfully
+
+  executor:
+    build: platform
+    command: ["python", "executor.py"]
+    restart: unless-stopped
+    environment:
+      ACTION_TOKEN: ${ACTION_TOKEN:?create .env with an ACTION_TOKEN first}
+    depends_on:
+      postgres:
+        condition: service_healthy
+
+  ops:
+    build: platform
+    entrypoint: ["python", "ops.py"]
+    environment:
+      DATABASE_URL: postgresql://platform:${OWNER_PASSWORD}@postgres:5432/platform
+    profiles: [tools]
+
+  history:
+    build: store
+    command: ["python", "-m", "history.load"]
+    environment:
+      KAFKA_URL: redpanda:9092
+    volumes:
+      - payments-data:/data
+    profiles: [tools]
+
+  ingest:
+    build: platform
+    command: ["python", "ingest.py"]
+    environment:
+      OLLAMA_HOST: http://host.docker.internal:11434
+    extra_hosts: ["host.docker.internal:host-gateway"]
+    volumes:
+      - ./agreements:/agreements:ro
+    depends_on:
+      postgres:
+        condition: service_healthy
+    profiles: [tools]
+
+  retrieval:
+    build: platform
+    command: ["uvicorn", "retrieval:app", "--host", "0.0.0.0", "--port", "8000", "--no-access-log"]
+    environment:
+      OLLAMA_HOST: http://host.docker.internal:11434
+    extra_hosts: ["host.docker.internal:host-gateway"]
+    depends_on:
+      postgres:
+        condition: service_healthy
+
+  compliance-agents:
+    build: platform
+    command: ["python", "compliance_agents.py"]
+    environment:
+      AGENT_HOST: compliance-agents
+      OLLAMA_HOST: http://host.docker.internal:11434
+    extra_hosts: ["host.docker.internal:host-gateway"]
+    volumes:
+      - agent-keys:/keys:ro
+    depends_on:
+      keys:
+        condition: service_completed_successfully
+      registry:
+        condition: service_started
+
+  compliance:
+    build: platform
+    entrypoint: ["python", "compliance.py"]
+    command: ["--schedule"]
+    restart: unless-stopped
+    environment:
+      OLLAMA_HOST: http://host.docker.internal:11434
+    extra_hosts: ["host.docker.internal:host-gateway"]
+    volumes:
+      - ./agreements:/agreements:ro
+      - agent-keys:/keys:ro
+    depends_on:
+      postgres:
+        condition: service_healthy
+      rabbitmq:
+        condition: service_healthy
+
+  rabbitmq-staging:
+    image: rabbitmq:4.4.1-management
+    hostname: rabbitmq-staging
+    environment:
+      RABBITMQ_DEFAULT_USER: store
+      RABBITMQ_DEFAULT_PASS: store
+    healthcheck:
+      test: ["CMD", "bash", "-c", "echo > /dev/tcp/127.0.0.1/5672"]
+      interval: 5s
+      timeout: 3s
+      retries: 20
+    profiles: [staging]
+
+  card-network-staging:
+    build: platform
+    command: ["uvicorn", "card_network:app", "--host", "0.0.0.0", "--port", "8000", "--no-access-log"]
+    profiles: [staging]
+
+  payments-staging:
+    image: order-fleet:${STAGING_PAYMENTS_VERSION:-2.0.0}
+    command: ["uvicorn", "services.payments:app", "--host", "0.0.0.0", "--port", "8000", "--no-access-log"]
+    environment:
+      SERVICE_NAME: payments-staging
+      AMQP_URL: amqp://store:store@rabbitmq-staging:5672/
+      CARD_NETWORK_URL: http://card-network-staging:8000
+    volumes:
+      - payments-staging-data:/data
+    depends_on:
+      rabbitmq-staging:
+        condition: service_healthy
+      card-network-staging:
+        condition: service_started
+    healthcheck:
+      test: ["CMD", "python", "-c", "import urllib.request; urllib.request.urlopen('http://127.0.0.1:8000/health', timeout=2)"]
+      interval: 5s
+      timeout: 3s
+      retries: 3
+    profiles: [staging]
+
+  traffic-staging:
+    image: order-fleet:2.0.0
+    command: ["python", "traffic.py"]
+    environment:
+      ORDERS_URL: ""
+      PAYMENTS_URL: http://payments-staging:8000
+    depends_on: [payments-staging]
+    profiles: [staging]
+
+volumes:
+  payments-data:
+  payments-staging-data:
+  rabbitmq-data:
+  redpanda-data:
+  postgres-data:
+  control-plane-data:
+  agent-keys:

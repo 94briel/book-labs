@@ -1,0 +1,23 @@
+### List all tasks
+GET http://localhost:5000/api/todos
+
+### Create a task
+POST http://localhost:5000/api/todos
+Content-Type: application/json
+
+{
+  "title": "Adding new tasks",
+  "description": "Adding a task using a POST request",
+  "completed": true
+}
+### Replace a task
+PUT http://localhost:5000/api/todos/1
+Content-Type: application/json
+
+{
+  "title": "Modify a task",
+  "description": "Modifying a task using a PUT request",
+  "completed": true
+}
+### Delete a task
+DELETE http://localhost:5000/api/todos/2

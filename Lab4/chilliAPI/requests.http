@@ -1,0 +1,66 @@
+### Repopulate the catalog after a restart, expecting a 201 each
+POST http://localhost:3001/chillies
+Content-Type: application/json
+
+{ "chName": "Chipotle Pepper", "chOrigin": "Mexico", "chHeat": 2500 }
+
+###
+POST http://localhost:3001/chillies
+Content-Type: application/json
+
+{ "chName": "Cayenne Pepper", "chOrigin": "French GUyana", "chHeat": 50000 }
+
+###
+POST http://localhost:3001/chillies
+Content-Type: application/json
+
+{ "chName": "Devil's Tongue Pepper", "chOrigin": "USA", "chHeat": 250000 }
+### -----------------------------------------------
+
+### A creation missing its heat, expecting a 400
+POST http://localhost:3001/chillies
+Content-Type: application/json
+
+{
+  "chName": "Mystery Pepper",
+  "chOrigin": "Unknown"
+}
+
+### A heat that is not a number, expecting a 400
+POST http://localhost:3001/chillies
+Content-Type: application/json
+
+{
+  "chName": "Ghost Pepper",
+  "chOrigin": "India",
+  "chHeat": "very hot"
+}
+
+### A heat of zero is legitimate, expecting a 201
+POST http://localhost:3001/chillies
+Content-Type: application/json
+
+{
+  "chName": "Bell Pepper",
+  "chOrigin": "Mexico",
+  "chHeat": 0
+}
+
+### A body that is not JSON at all, expecting a 400 nobody wrote
+POST http://localhost:3001/chillies
+Content-Type: application/json
+
+this is not json
+
+### An address no route claims, expecting our handwritten 404
+GET http://localhost:3001/nowhere
+
+### An identifier that is not a number, expecting a 404 with a different author
+GET http://localhost:3001/chillies/abc
+
+### The catalog without credentials, expecting a 401
+GET http://localhost:3001/chillies
+
+### The catalog with credentials, expecting a 200
+GET http://localhost:3001/chillies
+X-API-Key: chilli-secret

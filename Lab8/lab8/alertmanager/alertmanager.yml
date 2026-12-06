@@ -1,0 +1,11 @@
+route:
+  receiver: monitoring-loop
+  group_by: [alertname, service]
+  group_wait: 10s
+  group_interval: 1m
+  repeat_interval: 5m
+
+receivers:
+  - name: monitoring-loop
+    webhook_configs:
+      - url: http://monitoring-loop:8000/alerts

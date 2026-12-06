@@ -1,0 +1,3199 @@
+{
+ "week": "2026-11-09",
+ "seed": 20261109,
+ "payments": [
+  {
+   "id": 900001,
+   "order_id": 5001,
+   "amount": 299.0,
+   "idempotency_key": "7007eca4f49f5a654c08af2f9b287254",
+   "captured_at": "2026-11-09T10:56:15+00:00",
+   "batch_id": "settle-2026-11-10T02:00",
+   "refunded_at": null
+  },
+  {
+   "id": 900002,
+   "order_id": 5002,
+   "amount": 998.0,
+   "idempotency_key": "d8a484f5bdd347ffba17c3b17515ad28",
+   "captured_at": "2026-11-09T11:19:12+00:00",
+   "batch_id": "settle-2026-11-10T02:00",
+   "refunded_at": null
+  },
+  {
+   "id": 900003,
+   "order_id": 5003,
+   "amount": 998.0,
+   "idempotency_key": "f36882a411bf4c1d3021fc76db055e36",
+   "captured_at": "2026-11-09T11:20:39+00:00",
+   "batch_id": "settle-2026-11-10T02:00",
+   "refunded_at": null
+  },
+  {
+   "id": 900004,
+   "order_id": 5004,
+   "amount": 78.0,
+   "idempotency_key": "aee69d1ec63b954d5efddb935168d8ea",
+   "captured_at": "2026-11-09T11:44:03+00:00",
+   "batch_id": "settle-2026-11-10T02:00",
+   "refunded_at": null
+  },
+  {
+   "id": 900005,
+   "order_id": 5005,
+   "amount": 78.0,
+   "idempotency_key": "067bbf07724d74fefe3c71698d4c20e3",
+   "captured_at": "2026-11-09T11:53:34+00:00",
+   "batch_id": "settle-2026-11-10T02:00",
+   "refunded_at": null
+  },
+  {
+   "id": 900006,
+   "order_id": 5006,
+   "amount": 299.0,
+   "idempotency_key": "aadeb13e7b4c3d5da2c83058bd4c51cd",
+   "captured_at": "2026-11-09T15:43:19+00:00",
+   "batch_id": "settle-2026-11-10T02:00",
+   "refunded_at": null
+  },
+  {
+   "id": 900007,
+   "order_id": 5007,
+   "amount": 39.0,
+   "idempotency_key": "0062c0224b43b9f608949dbf5991e8b6",
+   "captured_at": "2026-11-09T16:28:45+00:00",
+   "batch_id": "settle-2026-11-10T02:00",
+   "refunded_at": null
+  },
+  {
+   "id": 900008,
+   "order_id": 5008,
+   "amount": 39.0,
+   "idempotency_key": "7d17659ec6977148bd92f11a5e10715d",
+   "captured_at": "2026-11-09T16:55:02+00:00",
+   "batch_id": "settle-2026-11-10T02:00",
+   "refunded_at": null
+  },
+  {
+   "id": 900009,
+   "order_id": 5009,
+   "amount": 499.0,
+   "idempotency_key": "e757ed7e233897d51e9b4c6f9f45addd",
+   "captured_at": "2026-11-09T19:16:15+00:00",
+   "batch_id": "settle-2026-11-10T02:00",
+   "refunded_at": null
+  },
+  {
+   "id": 900010,
+   "order_id": 5010,
+   "amount": 39.0,
+   "idempotency_key": "b1f035e18a4d9cc2fdefb4b37348cb12",
+   "captured_at": "2026-11-09T19:51:42+00:00",
+   "batch_id": "settle-2026-11-10T02:00",
+   "refunded_at": null
+  },
+  {
+   "id": 900011,
+   "order_id": 5011,
+   "amount": 78.0,
+   "idempotency_key": "9c1d39da1afd3afcb98ef7e237840881",
+   "captured_at": "2026-11-10T01:59:57+00:00",
+   "batch_id": "settle-2026-11-10T02:00",
+   "refunded_at": null
+  },
+  {
+   "id": 900012,
+   "order_id": 5012,
+   "amount": 998.0,
+   "idempotency_key": "66ddace0659955b60570a4d28e058904",
+   "captured_at": "2026-11-10T09:34:51+00:00",
+   "batch_id": "settle-2026-11-11T02:00",
+   "refunded_at": null
+  },
+  {
+   "id": 900013,
+   "order_id": 5013,
+   "amount": 598.0,
+   "idempotency_key": "889ba244fe9b81bd9e27d267936dd3b6",
+   "captured_at": "2026-11-10T10:56:22+00:00",
+   "batch_id": "settle-2026-11-11T02:00",
+   "refunded_at": null
+  },
+  {
+   "id": 900014,
+   "order_id": 5014,
+   "amount": 998.0,
+   "idempotency_key": "90db4a47674be342a7fa4d66ce02a60b",
+   "captured_at": "2026-11-10T11:21:52+00:00",
+   "batch_id": "settle-2026-11-11T02:00",
+   "refunded_at": null
+  },
+  {
+   "id": 900015,
+   "order_id": 5015,
+   "amount": 39.0,
+   "idempotency_key": "bb24c5ee3f185e42b14194871846cc11",
+   "captured_at": "2026-11-10T11:57:38+00:00",
+   "batch_id": "settle-2026-11-11T02:00",
+   "refunded_at": null
+  },
+  {
+   "id": 900016,
+   "order_id": 5016,
+   "amount": 78.0,
+   "idempotency_key": "bf3fbe655435758e6c6a08700579b90b",
+   "captured_at": "2026-11-10T12:36:39+00:00",
+   "batch_id": "settle-2026-11-11T02:00",
+   "refunded_at": null
+  },
+  {
+   "id": 900017,
+   "order_id": 5017,
+   "amount": 39.0,
+   "idempotency_key": "5b3ea741cb0a88710eea7427aff4cff5",
+   "captured_at": "2026-11-10T13:30:26+00:00",
+   "batch_id": "settle-2026-11-11T02:00",
+   "refunded_at": null
+  },
+  {
+   "id": 900018,
+   "order_id": 5018,
+   "amount": 998.0,
+   "idempotency_key": "dac68bad7a396e094fa904e792f0e463",
+   "captured_at": "2026-11-10T15:42:52+00:00",
+   "batch_id": "settle-2026-11-11T02:00",
+   "refunded_at": null
+  },
+  {
+   "id": 900019,
+   "order_id": 5019,
+   "amount": 499.0,
+   "idempotency_key": "8c9a772bee1eb46d6538120fa30f7dcf",
+   "captured_at": "2026-11-10T16:16:05+00:00",
+   "batch_id": "settle-2026-11-11T02:00",
+   "refunded_at": null
+  },
+  {
+   "id": 900020,
+   "order_id": 5020,
+   "amount": 299.0,
+   "idempotency_key": "4d28a766c0de50f4a43aff03dca3d0bd",
+   "captured_at": "2026-11-10T18:20:36+00:00",
+   "batch_id": "settle-2026-11-11T02:00",
+   "refunded_at": null
+  },
+  {
+   "id": 900021,
+   "order_id": 5021,
+   "amount": 598.0,
+   "idempotency_key": "3cd945ae0e042950ca26dc6b50b05e6a",
+   "captured_at": "2026-11-10T19:14:36+00:00",
+   "batch_id": "settle-2026-11-11T02:00",
+   "refunded_at": null
+  },
+  {
+   "id": 900022,
+   "order_id": 5022,
+   "amount": 998.0,
+   "idempotency_key": "ef891f5018d2944116c78f6042710f5e",
+   "captured_at": "2026-11-11T09:27:17+00:00",
+   "batch_id": "settle-2026-11-12T02:00",
+   "refunded_at": null
+  },
+  {
+   "id": 900023,
+   "order_id": 5023,
+   "amount": 39.0,
+   "idempotency_key": "b9dcdc1c7ca5217bfcdaccfc45e88aa4",
+   "captured_at": "2026-11-11T10:15:00+00:00",
+   "batch_id": "settle-2026-11-12T02:00",
+   "refunded_at": null
+  },
+  {
+   "id": 900024,
+   "order_id": 5024,
+   "amount": 299.0,
+   "idempotency_key": "65ecb4e32a988ca7653de395213efe5c",
+   "captured_at": "2026-11-11T10:32:58+00:00",
+   "batch_id": "settle-2026-11-12T02:00",
+   "refunded_at": null
+  },
+  {
+   "id": 900025,
+   "order_id": 5025,
+   "amount": 39.0,
+   "idempotency_key": "de5eb9764ac0c699b6f788c63e68e739",
+   "captured_at": "2026-11-11T10:38:10+00:00",
+   "batch_id": "settle-2026-11-12T02:00",
+   "refunded_at": null
+  },
+  {
+   "id": 900026,
+   "order_id": 5026,
+   "amount": 39.0,
+   "idempotency_key": "2059f71eca042b89726bb44c1ddee380",
+   "captured_at": "2026-11-11T11:14:46+00:00",
+   "batch_id": "settle-2026-11-12T02:00",
+   "refunded_at": null
+  },
+  {
+   "id": 900027,
+   "order_id": 5027,
+   "amount": 998.0,
+   "idempotency_key": "5e53d272b5cc750bb9b6ff12af6eb9b6",
+   "captured_at": "2026-11-11T11:25:24+00:00",
+   "batch_id": "settle-2026-11-12T02:00",
+   "refunded_at": null
+  },
+  {
+   "id": 900028,
+   "order_id": 5028,
+   "amount": 39.0,
+   "idempotency_key": "5632d986d405fe9f4cf270fb8a66534a",
+   "captured_at": "2026-11-11T12:20:07+00:00",
+   "batch_id": "settle-2026-11-12T02:00",
+   "refunded_at": null
+  },
+  {
+   "id": 900029,
+   "order_id": 5029,
+   "amount": 299.0,
+   "idempotency_key": "9b53ef7f88a7f4cfe199d32455ee426f",
+   "captured_at": "2026-11-11T13:24:19+00:00",
+   "batch_id": "settle-2026-11-12T02:00",
+   "refunded_at": null
+  },
+  {
+   "id": 900030,
+   "order_id": 5030,
+   "amount": 39.0,
+   "idempotency_key": "ce874343a1feb03bfb858636144c4362",
+   "captured_at": "2026-11-11T14:29:32+00:00",
+   "batch_id": "settle-2026-11-12T02:00",
+   "refunded_at": null
+  },
+  {
+   "id": 900031,
+   "order_id": 5031,
+   "amount": 499.0,
+   "idempotency_key": "1ebcf39c0162c64db3d07d5ce44dc761",
+   "captured_at": "2026-11-11T15:05:59+00:00",
+   "batch_id": "settle-2026-11-12T02:00",
+   "refunded_at": null
+  },
+  {
+   "id": 900032,
+   "order_id": 5032,
+   "amount": 598.0,
+   "idempotency_key": "aebfd389d2113aeaa200311760585cb1",
+   "captured_at": "2026-11-11T15:42:10+00:00",
+   "batch_id": null,
+   "refunded_at": "2026-11-11T15:42:13+00:00"
+  },
+  {
+   "id": 900033,
+   "order_id": 5033,
+   "amount": 998.0,
+   "idempotency_key": "717dd87f9cd453deb9ece8ad01ef64bc",
+   "captured_at": "2026-11-11T16:42:10+00:00",
+   "batch_id": "settle-2026-11-12T02:00",
+   "refunded_at": null
+  },
+  {
+   "id": 900034,
+   "order_id": 5034,
+   "amount": 598.0,
+   "idempotency_key": "4bc76a8e7f0ba2ee6d1cc128f5a54d1e",
+   "captured_at": "2026-11-12T08:28:28+00:00",
+   "batch_id": "settle-2026-11-16T02:00",
+   "refunded_at": null
+  },
+  {
+   "id": 900035,
+   "order_id": 5035,
+   "amount": 78.0,
+   "idempotency_key": "95921432569dd51ee2a9952f122cb4bb",
+   "captured_at": "2026-11-12T12:27:44+00:00",
+   "batch_id": "settle-2026-11-16T02:00",
+   "refunded_at": null
+  },
+  {
+   "id": 900036,
+   "order_id": 5036,
+   "amount": 78.0,
+   "idempotency_key": "9abd2b432479033aab396c96956b2cbf",
+   "captured_at": "2026-11-12T13:31:21+00:00",
+   "batch_id": "settle-2026-11-16T02:00",
+   "refunded_at": null
+  },
+  {
+   "id": 900037,
+   "order_id": 5037,
+   "amount": 39.0,
+   "idempotency_key": "9e021b73d9f14ffab70d0ffe6e94a71b",
+   "captured_at": "2026-11-12T15:09:06+00:00",
+   "batch_id": "settle-2026-11-16T02:00",
+   "refunded_at": null
+  },
+  {
+   "id": 900038,
+   "order_id": 5038,
+   "amount": 39.0,
+   "idempotency_key": "229ad5c937140276b8fbb9fbd15471a7",
+   "captured_at": "2026-11-12T16:11:01+00:00",
+   "batch_id": "settle-2026-11-16T02:00",
+   "refunded_at": null
+  },
+  {
+   "id": 900039,
+   "order_id": 5039,
+   "amount": 499.0,
+   "idempotency_key": "6b46702c8f4240160492ba66ca9f599e",
+   "captured_at": "2026-11-12T16:57:02+00:00",
+   "batch_id": "settle-2026-11-16T02:00",
+   "refunded_at": null
+  },
+  {
+   "id": 900040,
+   "order_id": 5040,
+   "amount": 39.0,
+   "idempotency_key": "39a3c6e27f136c8ab5a2e5f9edbbc14e",
+   "captured_at": "2026-11-12T17:10:05+00:00",
+   "batch_id": "settle-2026-11-16T02:00",
+   "refunded_at": null
+  },
+  {
+   "id": 900041,
+   "order_id": 5041,
+   "amount": 598.0,
+   "idempotency_key": "66affaaecc65ce77eeb22e2618f815d0",
+   "captured_at": "2026-11-12T19:12:30+00:00",
+   "batch_id": "settle-2026-11-16T02:00",
+   "refunded_at": null
+  },
+  {
+   "id": 900042,
+   "order_id": 5042,
+   "amount": 598.0,
+   "idempotency_key": "7823950add437d9b677313fa6d681322",
+   "captured_at": "2026-11-12T19:22:17+00:00",
+   "batch_id": "settle-2026-11-16T02:00",
+   "refunded_at": null
+  },
+  {
+   "id": 900043,
+   "order_id": 5043,
+   "amount": 78.0,
+   "idempotency_key": "fd9a10c6c6e97a0c468a6f57dcb07f1e",
+   "captured_at": "2026-11-12T19:56:17+00:00",
+   "batch_id": "settle-2026-11-16T02:00",
+   "refunded_at": null
+  },
+  {
+   "id": 900044,
+   "order_id": 5044,
+   "amount": 39.0,
+   "idempotency_key": "0a43e7aaf7cea74cf62fc7b50300e36e",
+   "captured_at": "2026-11-13T08:00:49+00:00",
+   "batch_id": "settle-2026-11-16T02:00",
+   "refunded_at": null
+  },
+  {
+   "id": 900045,
+   "order_id": 5045,
+   "amount": 499.0,
+   "idempotency_key": "f6e00598b4b7512296231fdb0e37c111",
+   "captured_at": "2026-11-13T08:07:04+00:00",
+   "batch_id": "settle-2026-11-16T02:00",
+   "refunded_at": null
+  },
+  {
+   "id": 900046,
+   "order_id": 5046,
+   "amount": 499.0,
+   "idempotency_key": "37066237ed9d07c2d4eb2e849d1c6ea7",
+   "captured_at": "2026-11-13T08:49:29+00:00",
+   "batch_id": "settle-2026-11-16T02:00",
+   "refunded_at": null
+  },
+  {
+   "id": 900047,
+   "order_id": 5047,
+   "amount": 299.0,
+   "idempotency_key": "1f2adffedac092a8bb55a393e0b4c971",
+   "captured_at": "2026-11-13T08:54:21+00:00",
+   "batch_id": "settle-2026-11-16T02:00",
+   "refunded_at": null
+  },
+  {
+   "id": 900048,
+   "order_id": 5048,
+   "amount": 998.0,
+   "idempotency_key": "caaf8045f447ac7b2c114ab0689d416d",
+   "captured_at": "2026-11-13T09:04:12+00:00",
+   "batch_id": "settle-2026-11-16T02:00",
+   "refunded_at": null
+  },
+  {
+   "id": 900049,
+   "order_id": 5049,
+   "amount": 998.0,
+   "idempotency_key": "221efbc277c0bd171de03fa7e34c79d2",
+   "captured_at": "2026-11-13T09:31:40+00:00",
+   "batch_id": "settle-2026-11-16T02:00",
+   "refunded_at": null
+  },
+  {
+   "id": 900050,
+   "order_id": 5050,
+   "amount": 499.0,
+   "idempotency_key": "b11389a37074d7c1fa7cd9e719472134",
+   "captured_at": "2026-11-13T11:20:07+00:00",
+   "batch_id": "settle-2026-11-16T02:00",
+   "refunded_at": null
+  },
+  {
+   "id": 900051,
+   "order_id": 5051,
+   "amount": 39.0,
+   "idempotency_key": "18da444876a167c805e83be41c3174da",
+   "captured_at": "2026-11-13T14:32:48+00:00",
+   "batch_id": "settle-2026-11-16T02:00",
+   "refunded_at": null
+  },
+  {
+   "id": 900052,
+   "order_id": 5052,
+   "amount": 39.0,
+   "idempotency_key": "25835d76f70e6aca49391b5d9397c717",
+   "captured_at": "2026-11-13T15:52:14+00:00",
+   "batch_id": "settle-2026-11-16T02:00",
+   "refunded_at": null
+  },
+  {
+   "id": 900053,
+   "order_id": 5053,
+   "amount": 299.0,
+   "idempotency_key": "6f58eb562cbe47fbd99c3c312767d7b9",
+   "captured_at": "2026-11-13T16:46:21+00:00",
+   "batch_id": "settle-2026-11-16T02:00",
+   "refunded_at": null
+  },
+  {
+   "id": 900054,
+   "order_id": 5054,
+   "amount": 299.0,
+   "idempotency_key": "0a01b1b6e295e3ad583543cac9c212e6",
+   "captured_at": "2026-11-13T18:57:16+00:00",
+   "batch_id": "settle-2026-11-16T02:00",
+   "refunded_at": null
+  },
+  {
+   "id": 900055,
+   "order_id": 5055,
+   "amount": 299.0,
+   "idempotency_key": "abe26f544249521875fe47b629eafb61",
+   "captured_at": "2026-11-13T19:13:53+00:00",
+   "batch_id": "settle-2026-11-16T02:00",
+   "refunded_at": null
+  },
+  {
+   "id": 900056,
+   "order_id": 5056,
+   "amount": 299.0,
+   "idempotency_key": "ff36e64a448155a2837ecb19cafc1958",
+   "captured_at": "2026-11-13T19:56:42+00:00",
+   "batch_id": "settle-2026-11-16T02:00",
+   "refunded_at": null
+  }
+ ],
+ "settlements": [
+  {
+   "batch_id": "settle-2026-11-09T02:00",
+   "submitted_at": "2026-11-09T02:00:02+00:00",
+   "settled": 0,
+   "amount": 0
+  },
+  {
+   "batch_id": "settle-2026-11-10T02:00",
+   "submitted_at": "2026-11-10T02:00:01+00:00",
+   "settled": 11,
+   "amount": 3444.0
+  },
+  {
+   "batch_id": "settle-2026-11-11T02:00",
+   "submitted_at": "2026-11-11T02:00:02+00:00",
+   "settled": 10,
+   "amount": 5144.0
+  },
+  {
+   "batch_id": "settle-2026-11-12T02:00",
+   "submitted_at": "2026-11-12T02:00:02+00:00",
+   "settled": 11,
+   "amount": 4286.0
+  },
+  {
+   "batch_id": "settle-2026-11-16T02:00",
+   "submitted_at": "2026-11-16T02:00:03+00:00",
+   "settled": 23,
+   "amount": 7749.0
+  }
+ ],
+ "refund_refusals": [
+  {
+   "id": 900001,
+   "payment_id": 900011,
+   "order_id": 5011,
+   "refused_at": "2026-11-10T02:00:05+00:00",
+   "reason": "Payment 900011 is already settled"
+  }
+ ],
+ "events": [
+  {
+   "message_id": "5546d61cdea9f681d98d26c1c99f0507",
+   "correlation_id": "29870b86",
+   "value": {
+    "type": "order.placed",
+    "order_id": 5001,
+    "item": "phone",
+    "quantity": 1,
+    "amount": 299.0,
+    "charge_key": "7007eca4f49f5a654c08af2f9b287254",
+    "occurred_at": "2026-11-09T10:56:13+00:00"
+   }
+  },
+  {
+   "message_id": "af425123895139e008a9f1b809afeeda",
+   "correlation_id": "29870b86",
+   "value": {
+    "type": "inventory.reserved",
+    "order_id": 5001,
+    "item": "phone",
+    "quantity": 1,
+    "amount": 299.0,
+    "charge_key": "7007eca4f49f5a654c08af2f9b287254",
+    "occurred_at": "2026-11-09T10:56:14+00:00"
+   }
+  },
+  {
+   "message_id": "ce0ca62ebac0cf15beb2f9d4aac1e15b",
+   "correlation_id": "29870b86",
+   "value": {
+    "type": "payment.completed",
+    "order_id": 5001,
+    "item": "phone",
+    "quantity": 1,
+    "amount": 299.0,
+    "charge_key": "7007eca4f49f5a654c08af2f9b287254",
+    "payment_id": 900001,
+    "occurred_at": "2026-11-09T10:56:15+00:00"
+   }
+  },
+  {
+   "message_id": "5e8202a148b66d6649e3ab245d91f82d",
+   "correlation_id": "29870b86",
+   "value": {
+    "type": "shipping.scheduled",
+    "order_id": 5001,
+    "occurred_at": "2026-11-09T11:07:27+00:00"
+   }
+  },
+  {
+   "message_id": "6cd502e65b08d09a3d12a68615544043",
+   "correlation_id": "696e48f1",
+   "value": {
+    "type": "order.placed",
+    "order_id": 5002,
+    "item": "tv",
+    "quantity": 2,
+    "amount": 998.0,
+    "charge_key": "d8a484f5bdd347ffba17c3b17515ad28",
+    "occurred_at": "2026-11-09T11:19:10+00:00"
+   }
+  },
+  {
+   "message_id": "6b85b3e1e59d60c7df5b2f14e1980a90",
+   "correlation_id": "696e48f1",
+   "value": {
+    "type": "inventory.reserved",
+    "order_id": 5002,
+    "item": "tv",
+    "quantity": 2,
+    "amount": 998.0,
+    "charge_key": "d8a484f5bdd347ffba17c3b17515ad28",
+    "occurred_at": "2026-11-09T11:19:11+00:00"
+   }
+  },
+  {
+   "message_id": "67cabf330dcfb28f7f1c6dda343f77bb",
+   "correlation_id": "696e48f1",
+   "value": {
+    "type": "payment.completed",
+    "order_id": 5002,
+    "item": "tv",
+    "quantity": 2,
+    "amount": 998.0,
+    "charge_key": "d8a484f5bdd347ffba17c3b17515ad28",
+    "payment_id": 900002,
+    "occurred_at": "2026-11-09T11:19:12+00:00"
+   }
+  },
+  {
+   "message_id": "396df138f7240bca4b94e3b4795f62f5",
+   "correlation_id": "696e48f1",
+   "value": {
+    "type": "shipping.scheduled",
+    "order_id": 5002,
+    "occurred_at": "2026-11-09T11:19:48+00:00"
+   }
+  },
+  {
+   "message_id": "c9ae877b63fa6562f05a604f58b28d07",
+   "correlation_id": "8db21dd5",
+   "value": {
+    "type": "order.placed",
+    "order_id": 5003,
+    "item": "tv",
+    "quantity": 2,
+    "amount": 998.0,
+    "charge_key": "f36882a411bf4c1d3021fc76db055e36",
+    "occurred_at": "2026-11-09T11:20:37+00:00"
+   }
+  },
+  {
+   "message_id": "9260e6adce3847a2f17999e6875a8b4c",
+   "correlation_id": "8db21dd5",
+   "value": {
+    "type": "inventory.reserved",
+    "order_id": 5003,
+    "item": "tv",
+    "quantity": 2,
+    "amount": 998.0,
+    "charge_key": "f36882a411bf4c1d3021fc76db055e36",
+    "occurred_at": "2026-11-09T11:20:38+00:00"
+   }
+  },
+  {
+   "message_id": "f07ca764eb707f762a1b4c87cb30b788",
+   "correlation_id": "8db21dd5",
+   "value": {
+    "type": "payment.completed",
+    "order_id": 5003,
+    "item": "tv",
+    "quantity": 2,
+    "amount": 998.0,
+    "charge_key": "f36882a411bf4c1d3021fc76db055e36",
+    "payment_id": 900003,
+    "occurred_at": "2026-11-09T11:20:39+00:00"
+   }
+  },
+  {
+   "message_id": "f5af47646ee55c186316901af79ccc0c",
+   "correlation_id": "8db21dd5",
+   "value": {
+    "type": "shipping.scheduled",
+    "order_id": 5003,
+    "occurred_at": "2026-11-09T11:22:36+00:00"
+   }
+  },
+  {
+   "message_id": "94c0c36c3cc43d627fa80e77fdfaaecf",
+   "correlation_id": "e1e3342f",
+   "value": {
+    "type": "order.placed",
+    "order_id": 5004,
+    "item": "chromecast",
+    "quantity": 2,
+    "amount": 78.0,
+    "charge_key": "aee69d1ec63b954d5efddb935168d8ea",
+    "occurred_at": "2026-11-09T11:44:01+00:00"
+   }
+  },
+  {
+   "message_id": "cd4030e18ce19e11828874f0394a9b1b",
+   "correlation_id": "e1e3342f",
+   "value": {
+    "type": "inventory.reserved",
+    "order_id": 5004,
+    "item": "chromecast",
+    "quantity": 2,
+    "amount": 78.0,
+    "charge_key": "aee69d1ec63b954d5efddb935168d8ea",
+    "occurred_at": "2026-11-09T11:44:02+00:00"
+   }
+  },
+  {
+   "message_id": "bfad05e4a144ad31f7afffb83e0599b2",
+   "correlation_id": "e1e3342f",
+   "value": {
+    "type": "payment.completed",
+    "order_id": 5004,
+    "item": "chromecast",
+    "quantity": 2,
+    "amount": 78.0,
+    "charge_key": "aee69d1ec63b954d5efddb935168d8ea",
+    "payment_id": 900004,
+    "occurred_at": "2026-11-09T11:44:03+00:00"
+   }
+  },
+  {
+   "message_id": "8c4406dcebedfa3c51da62bdcb0d303f",
+   "correlation_id": "9cda22c4",
+   "value": {
+    "type": "order.placed",
+    "order_id": 5005,
+    "item": "chromecast",
+    "quantity": 2,
+    "amount": 78.0,
+    "charge_key": "067bbf07724d74fefe3c71698d4c20e3",
+    "occurred_at": "2026-11-09T11:53:32+00:00"
+   }
+  },
+  {
+   "message_id": "cb3fb169b246363f9e6b31e47725deff",
+   "correlation_id": "9cda22c4",
+   "value": {
+    "type": "inventory.reserved",
+    "order_id": 5005,
+    "item": "chromecast",
+    "quantity": 2,
+    "amount": 78.0,
+    "charge_key": "067bbf07724d74fefe3c71698d4c20e3",
+    "occurred_at": "2026-11-09T11:53:33+00:00"
+   }
+  },
+  {
+   "message_id": "a17c236f7ee2a9e5da8d7969c7b907e4",
+   "correlation_id": "9cda22c4",
+   "value": {
+    "type": "payment.completed",
+    "order_id": 5005,
+    "item": "chromecast",
+    "quantity": 2,
+    "amount": 78.0,
+    "charge_key": "067bbf07724d74fefe3c71698d4c20e3",
+    "payment_id": 900005,
+    "occurred_at": "2026-11-09T11:53:34+00:00"
+   }
+  },
+  {
+   "message_id": "95afb1847e21cd7839cf3d8e3fff3634",
+   "correlation_id": "e1e3342f",
+   "value": {
+    "type": "shipping.scheduled",
+    "order_id": 5004,
+    "occurred_at": "2026-11-09T12:01:12+00:00"
+   }
+  },
+  {
+   "message_id": "df0e4b337897e494b421f020e978cd74",
+   "correlation_id": "9cda22c4",
+   "value": {
+    "type": "shipping.scheduled",
+    "order_id": 5005,
+    "occurred_at": "2026-11-09T12:06:37+00:00"
+   }
+  },
+  {
+   "message_id": "0a09fdd235b0b5f9f19d392f51805a11",
+   "correlation_id": "d5343595",
+   "value": {
+    "type": "order.placed",
+    "order_id": 5006,
+    "item": "phone",
+    "quantity": 1,
+    "amount": 299.0,
+    "charge_key": "aadeb13e7b4c3d5da2c83058bd4c51cd",
+    "occurred_at": "2026-11-09T15:43:17+00:00"
+   }
+  },
+  {
+   "message_id": "3f8b8682208da431e72ab606eca4693b",
+   "correlation_id": "d5343595",
+   "value": {
+    "type": "inventory.reserved",
+    "order_id": 5006,
+    "item": "phone",
+    "quantity": 1,
+    "amount": 299.0,
+    "charge_key": "aadeb13e7b4c3d5da2c83058bd4c51cd",
+    "occurred_at": "2026-11-09T15:43:18+00:00"
+   }
+  },
+  {
+   "message_id": "747da15693a2540382942fffdd62c74d",
+   "correlation_id": "d5343595",
+   "value": {
+    "type": "payment.completed",
+    "order_id": 5006,
+    "item": "phone",
+    "quantity": 1,
+    "amount": 299.0,
+    "charge_key": "aadeb13e7b4c3d5da2c83058bd4c51cd",
+    "payment_id": 900006,
+    "occurred_at": "2026-11-09T15:43:19+00:00"
+   }
+  },
+  {
+   "message_id": "656b8542ae944002097355686626b2d5",
+   "correlation_id": "d5343595",
+   "value": {
+    "type": "shipping.scheduled",
+    "order_id": 5006,
+    "occurred_at": "2026-11-09T15:56:19+00:00"
+   }
+  },
+  {
+   "message_id": "6fc34797b43473ead4627be6c382c25f",
+   "correlation_id": "da694429",
+   "value": {
+    "type": "order.placed",
+    "order_id": 5007,
+    "item": "chromecast",
+    "quantity": 1,
+    "amount": 39.0,
+    "charge_key": "0062c0224b43b9f608949dbf5991e8b6",
+    "occurred_at": "2026-11-09T16:28:43+00:00"
+   }
+  },
+  {
+   "message_id": "57c1b95302eff5006d9ebf8e4bb34148",
+   "correlation_id": "da694429",
+   "value": {
+    "type": "inventory.reserved",
+    "order_id": 5007,
+    "item": "chromecast",
+    "quantity": 1,
+    "amount": 39.0,
+    "charge_key": "0062c0224b43b9f608949dbf5991e8b6",
+    "occurred_at": "2026-11-09T16:28:44+00:00"
+   }
+  },
+  {
+   "message_id": "d2fc09562e9a6c2b7bdbb6874fff2575",
+   "correlation_id": "da694429",
+   "value": {
+    "type": "payment.completed",
+    "order_id": 5007,
+    "item": "chromecast",
+    "quantity": 1,
+    "amount": 39.0,
+    "charge_key": "0062c0224b43b9f608949dbf5991e8b6",
+    "payment_id": 900007,
+    "occurred_at": "2026-11-09T16:28:45+00:00"
+   }
+  },
+  {
+   "message_id": "cf5a8bba259e9d18e6041e06e365fa33",
+   "correlation_id": "da694429",
+   "value": {
+    "type": "shipping.scheduled",
+    "order_id": 5007,
+    "occurred_at": "2026-11-09T16:32:20+00:00"
+   }
+  },
+  {
+   "message_id": "49ad6339ffc8ba410629c878882061d9",
+   "correlation_id": "15130ee4",
+   "value": {
+    "type": "order.placed",
+    "order_id": 5008,
+    "item": "chromecast",
+    "quantity": 1,
+    "amount": 39.0,
+    "charge_key": "7d17659ec6977148bd92f11a5e10715d",
+    "occurred_at": "2026-11-09T16:55:00+00:00"
+   }
+  },
+  {
+   "message_id": "995b742d54adc6f9bd7f0e7858b598d1",
+   "correlation_id": "15130ee4",
+   "value": {
+    "type": "inventory.reserved",
+    "order_id": 5008,
+    "item": "chromecast",
+    "quantity": 1,
+    "amount": 39.0,
+    "charge_key": "7d17659ec6977148bd92f11a5e10715d",
+    "occurred_at": "2026-11-09T16:55:01+00:00"
+   }
+  },
+  {
+   "message_id": "ca44c5c6ba5d34d108108771fbaf37e3",
+   "correlation_id": "15130ee4",
+   "value": {
+    "type": "payment.completed",
+    "order_id": 5008,
+    "item": "chromecast",
+    "quantity": 1,
+    "amount": 39.0,
+    "charge_key": "7d17659ec6977148bd92f11a5e10715d",
+    "payment_id": 900008,
+    "occurred_at": "2026-11-09T16:55:02+00:00"
+   }
+  },
+  {
+   "message_id": "e9da1ec085ec7c5cfe974fd171b99249",
+   "correlation_id": "15130ee4",
+   "value": {
+    "type": "shipping.scheduled",
+    "order_id": 5008,
+    "occurred_at": "2026-11-09T17:05:16+00:00"
+   }
+  },
+  {
+   "message_id": "6ab264771c703d43e55ae618cb6da8c8",
+   "correlation_id": "252440cc",
+   "value": {
+    "type": "order.placed",
+    "order_id": 5009,
+    "item": "tv",
+    "quantity": 1,
+    "amount": 499.0,
+    "charge_key": "e757ed7e233897d51e9b4c6f9f45addd",
+    "occurred_at": "2026-11-09T19:16:13+00:00"
+   }
+  },
+  {
+   "message_id": "7bee0439154d678007ff15a537aa7110",
+   "correlation_id": "252440cc",
+   "value": {
+    "type": "inventory.reserved",
+    "order_id": 5009,
+    "item": "tv",
+    "quantity": 1,
+    "amount": 499.0,
+    "charge_key": "e757ed7e233897d51e9b4c6f9f45addd",
+    "occurred_at": "2026-11-09T19:16:14+00:00"
+   }
+  },
+  {
+   "message_id": "2c1205a2232434da30ae7adeec0803d5",
+   "correlation_id": "252440cc",
+   "value": {
+    "type": "payment.completed",
+    "order_id": 5009,
+    "item": "tv",
+    "quantity": 1,
+    "amount": 499.0,
+    "charge_key": "e757ed7e233897d51e9b4c6f9f45addd",
+    "payment_id": 900009,
+    "occurred_at": "2026-11-09T19:16:15+00:00"
+   }
+  },
+  {
+   "message_id": "0164807e7db41f549e149ef885f2e6eb",
+   "correlation_id": "252440cc",
+   "value": {
+    "type": "shipping.scheduled",
+    "order_id": 5009,
+    "occurred_at": "2026-11-09T19:21:17+00:00"
+   }
+  },
+  {
+   "message_id": "7b49b1fe70e9f751e603ee9c6429d18e",
+   "correlation_id": "42d6169e",
+   "value": {
+    "type": "order.placed",
+    "order_id": 5010,
+    "item": "chromecast",
+    "quantity": 1,
+    "amount": 39.0,
+    "charge_key": "b1f035e18a4d9cc2fdefb4b37348cb12",
+    "occurred_at": "2026-11-09T19:51:40+00:00"
+   }
+  },
+  {
+   "message_id": "f7a2f9d2fac8bc7a37d8dd7cee34974d",
+   "correlation_id": "42d6169e",
+   "value": {
+    "type": "inventory.reserved",
+    "order_id": 5010,
+    "item": "chromecast",
+    "quantity": 1,
+    "amount": 39.0,
+    "charge_key": "b1f035e18a4d9cc2fdefb4b37348cb12",
+    "occurred_at": "2026-11-09T19:51:41+00:00"
+   }
+  },
+  {
+   "message_id": "b1189f2f41263c99077ecd3ae98f28ce",
+   "correlation_id": "42d6169e",
+   "value": {
+    "type": "payment.completed",
+    "order_id": 5010,
+    "item": "chromecast",
+    "quantity": 1,
+    "amount": 39.0,
+    "charge_key": "b1f035e18a4d9cc2fdefb4b37348cb12",
+    "payment_id": 900010,
+    "occurred_at": "2026-11-09T19:51:42+00:00"
+   }
+  },
+  {
+   "message_id": "431cec592dfb7fa6bfc6d382088a736e",
+   "correlation_id": "42d6169e",
+   "value": {
+    "type": "shipping.scheduled",
+    "order_id": 5010,
+    "occurred_at": "2026-11-09T20:20:46+00:00"
+   }
+  },
+  {
+   "message_id": "e696030790534b1dbd201fc7de9b3320",
+   "correlation_id": "62e9e280",
+   "value": {
+    "type": "order.placed",
+    "order_id": 5012,
+    "item": "tv",
+    "quantity": 2,
+    "amount": 998.0,
+    "charge_key": "66ddace0659955b60570a4d28e058904",
+    "occurred_at": "2026-11-10T09:34:49+00:00"
+   }
+  },
+  {
+   "message_id": "c11ae11cd1e4fb0f3bdf45f638efa84d",
+   "correlation_id": "62e9e280",
+   "value": {
+    "type": "inventory.reserved",
+    "order_id": 5012,
+    "item": "tv",
+    "quantity": 2,
+    "amount": 998.0,
+    "charge_key": "66ddace0659955b60570a4d28e058904",
+    "occurred_at": "2026-11-10T09:34:50+00:00"
+   }
+  },
+  {
+   "message_id": "63aedaa9e6592d3a92ff6efff9069ec0",
+   "correlation_id": "62e9e280",
+   "value": {
+    "type": "payment.completed",
+    "order_id": 5012,
+    "item": "tv",
+    "quantity": 2,
+    "amount": 998.0,
+    "charge_key": "66ddace0659955b60570a4d28e058904",
+    "payment_id": 900012,
+    "occurred_at": "2026-11-10T09:34:51+00:00"
+   }
+  },
+  {
+   "message_id": "1738707f9fee9c2b626cafa5f3172c2b",
+   "correlation_id": "62e9e280",
+   "value": {
+    "type": "shipping.scheduled",
+    "order_id": 5012,
+    "occurred_at": "2026-11-10T09:41:35+00:00"
+   }
+  },
+  {
+   "message_id": "3f8d8354016e4d11074fe0456aa5c89c",
+   "correlation_id": "a29a45f1",
+   "value": {
+    "type": "order.placed",
+    "order_id": 5013,
+    "item": "phone",
+    "quantity": 2,
+    "amount": 598.0,
+    "charge_key": "889ba244fe9b81bd9e27d267936dd3b6",
+    "occurred_at": "2026-11-10T10:56:20+00:00"
+   }
+  },
+  {
+   "message_id": "44628aa6516c7f303baf1c1b9fa89af3",
+   "correlation_id": "a29a45f1",
+   "value": {
+    "type": "inventory.reserved",
+    "order_id": 5013,
+    "item": "phone",
+    "quantity": 2,
+    "amount": 598.0,
+    "charge_key": "889ba244fe9b81bd9e27d267936dd3b6",
+    "occurred_at": "2026-11-10T10:56:21+00:00"
+   }
+  },
+  {
+   "message_id": "2004e5eea5ad460726f98a58bd5de80d",
+   "correlation_id": "a29a45f1",
+   "value": {
+    "type": "payment.completed",
+    "order_id": 5013,
+    "item": "phone",
+    "quantity": 2,
+    "amount": 598.0,
+    "charge_key": "889ba244fe9b81bd9e27d267936dd3b6",
+    "payment_id": 900013,
+    "occurred_at": "2026-11-10T10:56:22+00:00"
+   }
+  },
+  {
+   "message_id": "54b53990724cd3f47e1acb53e144713f",
+   "correlation_id": "a29a45f1",
+   "value": {
+    "type": "shipping.scheduled",
+    "order_id": 5013,
+    "occurred_at": "2026-11-10T11:09:20+00:00"
+   }
+  },
+  {
+   "message_id": "e1450c17908d9d113961933407f7b02e",
+   "correlation_id": "ad11cd38",
+   "value": {
+    "type": "order.placed",
+    "order_id": 5014,
+    "item": "tv",
+    "quantity": 2,
+    "amount": 998.0,
+    "charge_key": "90db4a47674be342a7fa4d66ce02a60b",
+    "occurred_at": "2026-11-10T11:21:50+00:00"
+   }
+  },
+  {
+   "message_id": "23f5a5e9528b389431c6487539c845b1",
+   "correlation_id": "ad11cd38",
+   "value": {
+    "type": "inventory.reserved",
+    "order_id": 5014,
+    "item": "tv",
+    "quantity": 2,
+    "amount": 998.0,
+    "charge_key": "90db4a47674be342a7fa4d66ce02a60b",
+    "occurred_at": "2026-11-10T11:21:51+00:00"
+   }
+  },
+  {
+   "message_id": "f8bb0019e6f1c3cea0eff84c7874a0ae",
+   "correlation_id": "ad11cd38",
+   "value": {
+    "type": "payment.completed",
+    "order_id": 5014,
+    "item": "tv",
+    "quantity": 2,
+    "amount": 998.0,
+    "charge_key": "90db4a47674be342a7fa4d66ce02a60b",
+    "payment_id": 900014,
+    "occurred_at": "2026-11-10T11:21:52+00:00"
+   }
+  },
+  {
+   "message_id": "b6398d6a29a0fa5b20312b0aeb38395a",
+   "correlation_id": "ad11cd38",
+   "value": {
+    "type": "shipping.scheduled",
+    "order_id": 5014,
+    "occurred_at": "2026-11-10T11:45:59+00:00"
+   }
+  },
+  {
+   "message_id": "5fedc44182fdaee13e33ee1af0526d8e",
+   "correlation_id": "b99c9bda",
+   "value": {
+    "type": "order.placed",
+    "order_id": 5015,
+    "item": "chromecast",
+    "quantity": 1,
+    "amount": 39.0,
+    "charge_key": "bb24c5ee3f185e42b14194871846cc11",
+    "occurred_at": "2026-11-10T11:57:36+00:00"
+   }
+  },
+  {
+   "message_id": "bce3de2d9746ff740a225b91dcdb8ff6",
+   "correlation_id": "b99c9bda",
+   "value": {
+    "type": "inventory.reserved",
+    "order_id": 5015,
+    "item": "chromecast",
+    "quantity": 1,
+    "amount": 39.0,
+    "charge_key": "bb24c5ee3f185e42b14194871846cc11",
+    "occurred_at": "2026-11-10T11:57:37+00:00"
+   }
+  },
+  {
+   "message_id": "08a632025ff7429f097ad9ced7a7ff7a",
+   "correlation_id": "b99c9bda",
+   "value": {
+    "type": "payment.completed",
+    "order_id": 5015,
+    "item": "chromecast",
+    "quantity": 1,
+    "amount": 39.0,
+    "charge_key": "bb24c5ee3f185e42b14194871846cc11",
+    "payment_id": 900015,
+    "occurred_at": "2026-11-10T11:57:38+00:00"
+   }
+  },
+  {
+   "message_id": "6f2bc41bd5528aa826f815b9f653e3ff",
+   "correlation_id": "b99c9bda",
+   "value": {
+    "type": "shipping.scheduled",
+    "order_id": 5015,
+    "occurred_at": "2026-11-10T12:17:43+00:00"
+   }
+  },
+  {
+   "message_id": "218aa69aa60182855e0957b74118665f",
+   "correlation_id": "5c2ade10",
+   "value": {
+    "type": "order.placed",
+    "order_id": 5016,
+    "item": "chromecast",
+    "quantity": 2,
+    "amount": 78.0,
+    "charge_key": "bf3fbe655435758e6c6a08700579b90b",
+    "occurred_at": "2026-11-10T12:36:37+00:00"
+   }
+  },
+  {
+   "message_id": "0416894c13ad8a46587e24b70c39ba5b",
+   "correlation_id": "5c2ade10",
+   "value": {
+    "type": "inventory.reserved",
+    "order_id": 5016,
+    "item": "chromecast",
+    "quantity": 2,
+    "amount": 78.0,
+    "charge_key": "bf3fbe655435758e6c6a08700579b90b",
+    "occurred_at": "2026-11-10T12:36:38+00:00"
+   }
+  },
+  {
+   "message_id": "37b80802fe8cb5195233b1b33586b50c",
+   "correlation_id": "5c2ade10",
+   "value": {
+    "type": "payment.completed",
+    "order_id": 5016,
+    "item": "chromecast",
+    "quantity": 2,
+    "amount": 78.0,
+    "charge_key": "bf3fbe655435758e6c6a08700579b90b",
+    "payment_id": 900016,
+    "occurred_at": "2026-11-10T12:36:39+00:00"
+   }
+  },
+  {
+   "message_id": "dd76a1d2492e9a32332ceb3ee761098f",
+   "correlation_id": "5c2ade10",
+   "value": {
+    "type": "shipping.scheduled",
+    "order_id": 5016,
+    "occurred_at": "2026-11-10T12:42:24+00:00"
+   }
+  },
+  {
+   "message_id": "b1bebacd5e75e73daca66f869669368c",
+   "correlation_id": "7a809a21",
+   "value": {
+    "type": "order.placed",
+    "order_id": 5017,
+    "item": "chromecast",
+    "quantity": 1,
+    "amount": 39.0,
+    "charge_key": "5b3ea741cb0a88710eea7427aff4cff5",
+    "occurred_at": "2026-11-10T13:30:24+00:00"
+   }
+  },
+  {
+   "message_id": "8e7ab6ae2180706e002c80907156755c",
+   "correlation_id": "7a809a21",
+   "value": {
+    "type": "inventory.reserved",
+    "order_id": 5017,
+    "item": "chromecast",
+    "quantity": 1,
+    "amount": 39.0,
+    "charge_key": "5b3ea741cb0a88710eea7427aff4cff5",
+    "occurred_at": "2026-11-10T13:30:25+00:00"
+   }
+  },
+  {
+   "message_id": "5386b76808fb11c097179aa13a9af6b4",
+   "correlation_id": "7a809a21",
+   "value": {
+    "type": "payment.completed",
+    "order_id": 5017,
+    "item": "chromecast",
+    "quantity": 1,
+    "amount": 39.0,
+    "charge_key": "5b3ea741cb0a88710eea7427aff4cff5",
+    "payment_id": 900017,
+    "occurred_at": "2026-11-10T13:30:26+00:00"
+   }
+  },
+  {
+   "message_id": "2e26370905a7e17161042c956299b2af",
+   "correlation_id": "7a809a21",
+   "value": {
+    "type": "shipping.scheduled",
+    "order_id": 5017,
+    "occurred_at": "2026-11-10T13:58:10+00:00"
+   }
+  },
+  {
+   "message_id": "806eac95723d6fccb55740a857888655",
+   "correlation_id": "ecff44df",
+   "value": {
+    "type": "order.placed",
+    "order_id": 5018,
+    "item": "tv",
+    "quantity": 2,
+    "amount": 998.0,
+    "charge_key": "dac68bad7a396e094fa904e792f0e463",
+    "occurred_at": "2026-11-10T15:42:50+00:00"
+   }
+  },
+  {
+   "message_id": "c64fd852cac210c0df9b582fa2fe1d0c",
+   "correlation_id": "ecff44df",
+   "value": {
+    "type": "inventory.reserved",
+    "order_id": 5018,
+    "item": "tv",
+    "quantity": 2,
+    "amount": 998.0,
+    "charge_key": "dac68bad7a396e094fa904e792f0e463",
+    "occurred_at": "2026-11-10T15:42:51+00:00"
+   }
+  },
+  {
+   "message_id": "b4aebba989d3342bcd29812920dfd655",
+   "correlation_id": "ecff44df",
+   "value": {
+    "type": "payment.completed",
+    "order_id": 5018,
+    "item": "tv",
+    "quantity": 2,
+    "amount": 998.0,
+    "charge_key": "dac68bad7a396e094fa904e792f0e463",
+    "payment_id": 900018,
+    "occurred_at": "2026-11-10T15:42:52+00:00"
+   }
+  },
+  {
+   "message_id": "7dd788d5c96eef74943746365430c9e0",
+   "correlation_id": "ecff44df",
+   "value": {
+    "type": "shipping.scheduled",
+    "order_id": 5018,
+    "occurred_at": "2026-11-10T15:56:51+00:00"
+   }
+  },
+  {
+   "message_id": "86461d6cb0b99a3225ff0a0c9619e056",
+   "correlation_id": "db4fd9c1",
+   "value": {
+    "type": "order.placed",
+    "order_id": 5019,
+    "item": "tv",
+    "quantity": 1,
+    "amount": 499.0,
+    "charge_key": "8c9a772bee1eb46d6538120fa30f7dcf",
+    "occurred_at": "2026-11-10T16:16:03+00:00"
+   }
+  },
+  {
+   "message_id": "d2472f33c03dab1c885c2fcb334eec3c",
+   "correlation_id": "db4fd9c1",
+   "value": {
+    "type": "inventory.reserved",
+    "order_id": 5019,
+    "item": "tv",
+    "quantity": 1,
+    "amount": 499.0,
+    "charge_key": "8c9a772bee1eb46d6538120fa30f7dcf",
+    "occurred_at": "2026-11-10T16:16:04+00:00"
+   }
+  },
+  {
+   "message_id": "c15721d7bc178ecf4ecadc91c68ed4f5",
+   "correlation_id": "db4fd9c1",
+   "value": {
+    "type": "payment.completed",
+    "order_id": 5019,
+    "item": "tv",
+    "quantity": 1,
+    "amount": 499.0,
+    "charge_key": "8c9a772bee1eb46d6538120fa30f7dcf",
+    "payment_id": 900019,
+    "occurred_at": "2026-11-10T16:16:05+00:00"
+   }
+  },
+  {
+   "message_id": "8a833370da672ec5606a7cd970a7ca46",
+   "correlation_id": "db4fd9c1",
+   "value": {
+    "type": "shipping.scheduled",
+    "order_id": 5019,
+    "occurred_at": "2026-11-10T16:20:57+00:00"
+   }
+  },
+  {
+   "message_id": "67f001793578c143e08d82cf6c2cafe0",
+   "correlation_id": "373e226b",
+   "value": {
+    "type": "order.placed",
+    "order_id": 5020,
+    "item": "phone",
+    "quantity": 1,
+    "amount": 299.0,
+    "charge_key": "4d28a766c0de50f4a43aff03dca3d0bd",
+    "occurred_at": "2026-11-10T18:20:34+00:00"
+   }
+  },
+  {
+   "message_id": "37b97a1c9ce7441de6e7d32d58e857bb",
+   "correlation_id": "373e226b",
+   "value": {
+    "type": "inventory.reserved",
+    "order_id": 5020,
+    "item": "phone",
+    "quantity": 1,
+    "amount": 299.0,
+    "charge_key": "4d28a766c0de50f4a43aff03dca3d0bd",
+    "occurred_at": "2026-11-10T18:20:35+00:00"
+   }
+  },
+  {
+   "message_id": "63c594d917a5e9dc81fc4e15503302cf",
+   "correlation_id": "373e226b",
+   "value": {
+    "type": "payment.completed",
+    "order_id": 5020,
+    "item": "phone",
+    "quantity": 1,
+    "amount": 299.0,
+    "charge_key": "4d28a766c0de50f4a43aff03dca3d0bd",
+    "payment_id": 900020,
+    "occurred_at": "2026-11-10T18:20:36+00:00"
+   }
+  },
+  {
+   "message_id": "e127122a880d977019f89d4e26120019",
+   "correlation_id": "373e226b",
+   "value": {
+    "type": "shipping.scheduled",
+    "order_id": 5020,
+    "occurred_at": "2026-11-10T18:49:47+00:00"
+   }
+  },
+  {
+   "message_id": "81b7689ab2a61ce9653527099dad686c",
+   "correlation_id": "e445e3db",
+   "value": {
+    "type": "order.placed",
+    "order_id": 5021,
+    "item": "phone",
+    "quantity": 2,
+    "amount": 598.0,
+    "charge_key": "3cd945ae0e042950ca26dc6b50b05e6a",
+    "occurred_at": "2026-11-10T19:14:34+00:00"
+   }
+  },
+  {
+   "message_id": "acb498d1329bc29a2383e8a340274f94",
+   "correlation_id": "e445e3db",
+   "value": {
+    "type": "inventory.reserved",
+    "order_id": 5021,
+    "item": "phone",
+    "quantity": 2,
+    "amount": 598.0,
+    "charge_key": "3cd945ae0e042950ca26dc6b50b05e6a",
+    "occurred_at": "2026-11-10T19:14:35+00:00"
+   }
+  },
+  {
+   "message_id": "62ff69a37fa1d13fb6a858d8b8e65278",
+   "correlation_id": "e445e3db",
+   "value": {
+    "type": "payment.completed",
+    "order_id": 5021,
+    "item": "phone",
+    "quantity": 2,
+    "amount": 598.0,
+    "charge_key": "3cd945ae0e042950ca26dc6b50b05e6a",
+    "payment_id": 900021,
+    "occurred_at": "2026-11-10T19:14:36+00:00"
+   }
+  },
+  {
+   "message_id": "5f8e419e25e37404bce24e03994c1748",
+   "correlation_id": "e445e3db",
+   "value": {
+    "type": "shipping.scheduled",
+    "order_id": 5021,
+    "occurred_at": "2026-11-10T19:29:14+00:00"
+   }
+  },
+  {
+   "message_id": "47caac28ecb8006e7f0fdba69a2a5a64",
+   "correlation_id": "fab6d9bf",
+   "value": {
+    "type": "order.placed",
+    "order_id": 5022,
+    "item": "tv",
+    "quantity": 2,
+    "amount": 998.0,
+    "charge_key": "ef891f5018d2944116c78f6042710f5e",
+    "occurred_at": "2026-11-11T09:27:15+00:00"
+   }
+  },
+  {
+   "message_id": "8a12adde228a4d082d03f105189acdaa",
+   "correlation_id": "fab6d9bf",
+   "value": {
+    "type": "inventory.reserved",
+    "order_id": 5022,
+    "item": "tv",
+    "quantity": 2,
+    "amount": 998.0,
+    "charge_key": "ef891f5018d2944116c78f6042710f5e",
+    "occurred_at": "2026-11-11T09:27:16+00:00"
+   }
+  },
+  {
+   "message_id": "7a87c26d5593e5e6232c786b04c93bec",
+   "correlation_id": "fab6d9bf",
+   "value": {
+    "type": "payment.completed",
+    "order_id": 5022,
+    "item": "tv",
+    "quantity": 2,
+    "amount": 998.0,
+    "charge_key": "ef891f5018d2944116c78f6042710f5e",
+    "payment_id": 900022,
+    "occurred_at": "2026-11-11T09:27:17+00:00"
+   }
+  },
+  {
+   "message_id": "9fa310a0a9800d51112e579fc1368ad4",
+   "correlation_id": "fab6d9bf",
+   "value": {
+    "type": "shipping.scheduled",
+    "order_id": 5022,
+    "occurred_at": "2026-11-11T09:29:34+00:00"
+   }
+  },
+  {
+   "message_id": "b9fc6ec01a68326607137c7e6e42bcf6",
+   "correlation_id": "d41a6d57",
+   "value": {
+    "type": "order.placed",
+    "order_id": 5023,
+    "item": "chromecast",
+    "quantity": 1,
+    "amount": 39.0,
+    "charge_key": "b9dcdc1c7ca5217bfcdaccfc45e88aa4",
+    "occurred_at": "2026-11-11T10:14:58+00:00"
+   }
+  },
+  {
+   "message_id": "71c0a990565d8c7f73c7d224fb4a0b94",
+   "correlation_id": "d41a6d57",
+   "value": {
+    "type": "inventory.reserved",
+    "order_id": 5023,
+    "item": "chromecast",
+    "quantity": 1,
+    "amount": 39.0,
+    "charge_key": "b9dcdc1c7ca5217bfcdaccfc45e88aa4",
+    "occurred_at": "2026-11-11T10:14:59+00:00"
+   }
+  },
+  {
+   "message_id": "f1a567fee7b43ab5c5dc1f720f6d75bf",
+   "correlation_id": "d41a6d57",
+   "value": {
+    "type": "payment.completed",
+    "order_id": 5023,
+    "item": "chromecast",
+    "quantity": 1,
+    "amount": 39.0,
+    "charge_key": "b9dcdc1c7ca5217bfcdaccfc45e88aa4",
+    "payment_id": 900023,
+    "occurred_at": "2026-11-11T10:15:00+00:00"
+   }
+  },
+  {
+   "message_id": "855960e598449ef27983d7e0e80a9dc0",
+   "correlation_id": "892a5371",
+   "value": {
+    "type": "order.placed",
+    "order_id": 5024,
+    "item": "phone",
+    "quantity": 1,
+    "amount": 299.0,
+    "charge_key": "65ecb4e32a988ca7653de395213efe5c",
+    "occurred_at": "2026-11-11T10:32:56+00:00"
+   }
+  },
+  {
+   "message_id": "4569d6c14676dbd28e07723a31e5e036",
+   "correlation_id": "892a5371",
+   "value": {
+    "type": "inventory.reserved",
+    "order_id": 5024,
+    "item": "phone",
+    "quantity": 1,
+    "amount": 299.0,
+    "charge_key": "65ecb4e32a988ca7653de395213efe5c",
+    "occurred_at": "2026-11-11T10:32:57+00:00"
+   }
+  },
+  {
+   "message_id": "631fe025be2c7c603521eed0d7fd6a2e",
+   "correlation_id": "892a5371",
+   "value": {
+    "type": "payment.completed",
+    "order_id": 5024,
+    "item": "phone",
+    "quantity": 1,
+    "amount": 299.0,
+    "charge_key": "65ecb4e32a988ca7653de395213efe5c",
+    "payment_id": 900024,
+    "occurred_at": "2026-11-11T10:32:58+00:00"
+   }
+  },
+  {
+   "message_id": "e630035179653f9e01bdcfa1f7375111",
+   "correlation_id": "eecf4b96",
+   "value": {
+    "type": "order.placed",
+    "order_id": 5025,
+    "item": "chromecast",
+    "quantity": 1,
+    "amount": 39.0,
+    "charge_key": "de5eb9764ac0c699b6f788c63e68e739",
+    "occurred_at": "2026-11-11T10:38:08+00:00"
+   }
+  },
+  {
+   "message_id": "047621b4c5412e0088941cb8f3e8769c",
+   "correlation_id": "eecf4b96",
+   "value": {
+    "type": "inventory.reserved",
+    "order_id": 5025,
+    "item": "chromecast",
+    "quantity": 1,
+    "amount": 39.0,
+    "charge_key": "de5eb9764ac0c699b6f788c63e68e739",
+    "occurred_at": "2026-11-11T10:38:09+00:00"
+   }
+  },
+  {
+   "message_id": "cdcb0e0d371482ef92aa266437b4083d",
+   "correlation_id": "eecf4b96",
+   "value": {
+    "type": "payment.completed",
+    "order_id": 5025,
+    "item": "chromecast",
+    "quantity": 1,
+    "amount": 39.0,
+    "charge_key": "de5eb9764ac0c699b6f788c63e68e739",
+    "payment_id": 900025,
+    "occurred_at": "2026-11-11T10:38:10+00:00"
+   }
+  },
+  {
+   "message_id": "cad82b12a8e6bde3fde677c993e90d46",
+   "correlation_id": "892a5371",
+   "value": {
+    "type": "shipping.scheduled",
+    "order_id": 5024,
+    "occurred_at": "2026-11-11T10:52:09+00:00"
+   }
+  },
+  {
+   "message_id": "b7fbe5a31a27fa7b63b2275073d2b7b2",
+   "correlation_id": "eecf4b96",
+   "value": {
+    "type": "shipping.scheduled",
+    "order_id": 5025,
+    "occurred_at": "2026-11-11T10:59:24+00:00"
+   }
+  },
+  {
+   "message_id": "288fd45518a60b66f8c99effc5c54a2a",
+   "correlation_id": "9d558f66",
+   "value": {
+    "type": "order.placed",
+    "order_id": 5026,
+    "item": "chromecast",
+    "quantity": 1,
+    "amount": 39.0,
+    "charge_key": "2059f71eca042b89726bb44c1ddee380",
+    "occurred_at": "2026-11-11T11:14:44+00:00"
+   }
+  },
+  {
+   "message_id": "f1b28ef13c4a46a7ed07d56c72f68f93",
+   "correlation_id": "9d558f66",
+   "value": {
+    "type": "inventory.reserved",
+    "order_id": 5026,
+    "item": "chromecast",
+    "quantity": 1,
+    "amount": 39.0,
+    "charge_key": "2059f71eca042b89726bb44c1ddee380",
+    "occurred_at": "2026-11-11T11:14:45+00:00"
+   }
+  },
+  {
+   "message_id": "bc004f506745e887805475e749a053e8",
+   "correlation_id": "9d558f66",
+   "value": {
+    "type": "payment.completed",
+    "order_id": 5026,
+    "item": "chromecast",
+    "quantity": 1,
+    "amount": 39.0,
+    "charge_key": "2059f71eca042b89726bb44c1ddee380",
+    "payment_id": 900026,
+    "occurred_at": "2026-11-11T11:14:46+00:00"
+   }
+  },
+  {
+   "message_id": "ec0c3b20f4815517c843b1d3c3ee3c26",
+   "correlation_id": "4407a9e7",
+   "value": {
+    "type": "order.placed",
+    "order_id": 5027,
+    "item": "tv",
+    "quantity": 2,
+    "amount": 998.0,
+    "charge_key": "5e53d272b5cc750bb9b6ff12af6eb9b6",
+    "occurred_at": "2026-11-11T11:25:22+00:00"
+   }
+  },
+  {
+   "message_id": "f5196a9804e7d67c4d39ac44fdcb24a8",
+   "correlation_id": "4407a9e7",
+   "value": {
+    "type": "inventory.reserved",
+    "order_id": 5027,
+    "item": "tv",
+    "quantity": 2,
+    "amount": 998.0,
+    "charge_key": "5e53d272b5cc750bb9b6ff12af6eb9b6",
+    "occurred_at": "2026-11-11T11:25:23+00:00"
+   }
+  },
+  {
+   "message_id": "a9bfe5964221bd767e204d6b27ac1b1e",
+   "correlation_id": "4407a9e7",
+   "value": {
+    "type": "payment.completed",
+    "order_id": 5027,
+    "item": "tv",
+    "quantity": 2,
+    "amount": 998.0,
+    "charge_key": "5e53d272b5cc750bb9b6ff12af6eb9b6",
+    "payment_id": 900027,
+    "occurred_at": "2026-11-11T11:25:24+00:00"
+   }
+  },
+  {
+   "message_id": "e4d336827a3cc62c5c6bdac1cfa091c6",
+   "correlation_id": "9d558f66",
+   "value": {
+    "type": "shipping.scheduled",
+    "order_id": 5026,
+    "occurred_at": "2026-11-11T11:30:50+00:00"
+   }
+  },
+  {
+   "message_id": "d690da912f672218892b86d1679ca184",
+   "correlation_id": "4407a9e7",
+   "value": {
+    "type": "shipping.scheduled",
+    "order_id": 5027,
+    "occurred_at": "2026-11-11T11:37:04+00:00"
+   }
+  },
+  {
+   "message_id": "33b8bdbbae76cd0c64d7bb061de99255",
+   "correlation_id": "24e14552",
+   "value": {
+    "type": "order.placed",
+    "order_id": 5028,
+    "item": "chromecast",
+    "quantity": 1,
+    "amount": 39.0,
+    "charge_key": "5632d986d405fe9f4cf270fb8a66534a",
+    "occurred_at": "2026-11-11T12:20:05+00:00"
+   }
+  },
+  {
+   "message_id": "79e5cc91bec58f3e4d77dbc3cd633772",
+   "correlation_id": "24e14552",
+   "value": {
+    "type": "inventory.reserved",
+    "order_id": 5028,
+    "item": "chromecast",
+    "quantity": 1,
+    "amount": 39.0,
+    "charge_key": "5632d986d405fe9f4cf270fb8a66534a",
+    "occurred_at": "2026-11-11T12:20:06+00:00"
+   }
+  },
+  {
+   "message_id": "dd6246d5fbd4d571f98ffeec756e9fb4",
+   "correlation_id": "24e14552",
+   "value": {
+    "type": "payment.completed",
+    "order_id": 5028,
+    "item": "chromecast",
+    "quantity": 1,
+    "amount": 39.0,
+    "charge_key": "5632d986d405fe9f4cf270fb8a66534a",
+    "payment_id": 900028,
+    "occurred_at": "2026-11-11T12:20:07+00:00"
+   }
+  },
+  {
+   "message_id": "c662395af9d3c396513900e4868f845b",
+   "correlation_id": "24e14552",
+   "value": {
+    "type": "shipping.scheduled",
+    "order_id": 5028,
+    "occurred_at": "2026-11-11T12:22:28+00:00"
+   }
+  },
+  {
+   "message_id": "a56bf700edf46b648a83fe2cf8a23343",
+   "correlation_id": "6e893c7f",
+   "value": {
+    "type": "order.placed",
+    "order_id": 5029,
+    "item": "phone",
+    "quantity": 1,
+    "amount": 299.0,
+    "charge_key": "9b53ef7f88a7f4cfe199d32455ee426f",
+    "occurred_at": "2026-11-11T13:24:17+00:00"
+   }
+  },
+  {
+   "message_id": "0071a41149b3157c64d8e0281c930881",
+   "correlation_id": "6e893c7f",
+   "value": {
+    "type": "inventory.reserved",
+    "order_id": 5029,
+    "item": "phone",
+    "quantity": 1,
+    "amount": 299.0,
+    "charge_key": "9b53ef7f88a7f4cfe199d32455ee426f",
+    "occurred_at": "2026-11-11T13:24:18+00:00"
+   }
+  },
+  {
+   "message_id": "a1f98b1b0963e44c4e839deb8e4b2c3e",
+   "correlation_id": "6e893c7f",
+   "value": {
+    "type": "payment.completed",
+    "order_id": 5029,
+    "item": "phone",
+    "quantity": 1,
+    "amount": 299.0,
+    "charge_key": "9b53ef7f88a7f4cfe199d32455ee426f",
+    "payment_id": 900029,
+    "occurred_at": "2026-11-11T13:24:19+00:00"
+   }
+  },
+  {
+   "message_id": "4b6667acfa15172733efcae5c56c1e71",
+   "correlation_id": "6e893c7f",
+   "value": {
+    "type": "shipping.scheduled",
+    "order_id": 5029,
+    "occurred_at": "2026-11-11T13:35:27+00:00"
+   }
+  },
+  {
+   "message_id": "f48c1448875bc0cc976a0ab6c709d70e",
+   "correlation_id": "d41a6d57",
+   "value": {
+    "type": "shipping.scheduled",
+    "order_id": 5023,
+    "occurred_at": "2026-11-11T14:15:00+00:00"
+   }
+  },
+  {
+   "message_id": "45b4b7bc10e5d353da1f0c0cb06d1eef",
+   "correlation_id": "a6496123",
+   "value": {
+    "type": "order.placed",
+    "order_id": 5030,
+    "item": "chromecast",
+    "quantity": 1,
+    "amount": 39.0,
+    "charge_key": "ce874343a1feb03bfb858636144c4362",
+    "occurred_at": "2026-11-11T14:29:30+00:00"
+   }
+  },
+  {
+   "message_id": "cd26593a824587461a31370a983d5a65",
+   "correlation_id": "a6496123",
+   "value": {
+    "type": "inventory.reserved",
+    "order_id": 5030,
+    "item": "chromecast",
+    "quantity": 1,
+    "amount": 39.0,
+    "charge_key": "ce874343a1feb03bfb858636144c4362",
+    "occurred_at": "2026-11-11T14:29:31+00:00"
+   }
+  },
+  {
+   "message_id": "129a505d5fc5c1aef4d9293e9af54cb9",
+   "correlation_id": "a6496123",
+   "value": {
+    "type": "payment.completed",
+    "order_id": 5030,
+    "item": "chromecast",
+    "quantity": 1,
+    "amount": 39.0,
+    "charge_key": "ce874343a1feb03bfb858636144c4362",
+    "payment_id": 900030,
+    "occurred_at": "2026-11-11T14:29:32+00:00"
+   }
+  },
+  {
+   "message_id": "746a974c1ce3d86e6410b85179190be0",
+   "correlation_id": "a6496123",
+   "value": {
+    "type": "shipping.scheduled",
+    "order_id": 5030,
+    "occurred_at": "2026-11-11T14:51:28+00:00"
+   }
+  },
+  {
+   "message_id": "c7226715c70a7e2e44f9e8d4d99964e0",
+   "correlation_id": "7de750cc",
+   "value": {
+    "type": "order.placed",
+    "order_id": 5031,
+    "item": "tv",
+    "quantity": 1,
+    "amount": 499.0,
+    "charge_key": "1ebcf39c0162c64db3d07d5ce44dc761",
+    "occurred_at": "2026-11-11T15:05:57+00:00"
+   }
+  },
+  {
+   "message_id": "84ac2f1e53e584477fa75fa3f83e3eaf",
+   "correlation_id": "7de750cc",
+   "value": {
+    "type": "inventory.reserved",
+    "order_id": 5031,
+    "item": "tv",
+    "quantity": 1,
+    "amount": 499.0,
+    "charge_key": "1ebcf39c0162c64db3d07d5ce44dc761",
+    "occurred_at": "2026-11-11T15:05:58+00:00"
+   }
+  },
+  {
+   "message_id": "13204539fd079ec4c8cc73f15d4c9db3",
+   "correlation_id": "7de750cc",
+   "value": {
+    "type": "payment.completed",
+    "order_id": 5031,
+    "item": "tv",
+    "quantity": 1,
+    "amount": 499.0,
+    "charge_key": "1ebcf39c0162c64db3d07d5ce44dc761",
+    "payment_id": 900031,
+    "occurred_at": "2026-11-11T15:05:59+00:00"
+   }
+  },
+  {
+   "message_id": "6104e393b817b83542b5504540fe070b",
+   "correlation_id": "7de750cc",
+   "value": {
+    "type": "shipping.scheduled",
+    "order_id": 5031,
+    "occurred_at": "2026-11-11T15:15:06+00:00"
+   }
+  },
+  {
+   "message_id": "80a70ba59c8f33141a1d714d9216b921",
+   "correlation_id": "07c44d4a",
+   "value": {
+    "type": "order.placed",
+    "order_id": 5033,
+    "item": "tv",
+    "quantity": 2,
+    "amount": 998.0,
+    "charge_key": "717dd87f9cd453deb9ece8ad01ef64bc",
+    "occurred_at": "2026-11-11T16:42:08+00:00"
+   }
+  },
+  {
+   "message_id": "4985e6f536ef84aaec3a44cc66089ab5",
+   "correlation_id": "07c44d4a",
+   "value": {
+    "type": "inventory.reserved",
+    "order_id": 5033,
+    "item": "tv",
+    "quantity": 2,
+    "amount": 998.0,
+    "charge_key": "717dd87f9cd453deb9ece8ad01ef64bc",
+    "occurred_at": "2026-11-11T16:42:09+00:00"
+   }
+  },
+  {
+   "message_id": "052db92f0182e9cf164e2afa441cebc7",
+   "correlation_id": "07c44d4a",
+   "value": {
+    "type": "payment.completed",
+    "order_id": 5033,
+    "item": "tv",
+    "quantity": 2,
+    "amount": 998.0,
+    "charge_key": "717dd87f9cd453deb9ece8ad01ef64bc",
+    "payment_id": 900033,
+    "occurred_at": "2026-11-11T16:42:10+00:00"
+   }
+  },
+  {
+   "message_id": "c8ede5ef3172dda0701a297b855cb616",
+   "correlation_id": "07c44d4a",
+   "value": {
+    "type": "shipping.scheduled",
+    "order_id": 5033,
+    "occurred_at": "2026-11-11T17:08:39+00:00"
+   }
+  },
+  {
+   "message_id": "0ff2a7dce821dc5b599015e86fac1573",
+   "correlation_id": "d591778c",
+   "value": {
+    "type": "order.placed",
+    "order_id": 5034,
+    "item": "phone",
+    "quantity": 2,
+    "amount": 598.0,
+    "charge_key": "4bc76a8e7f0ba2ee6d1cc128f5a54d1e",
+    "occurred_at": "2026-11-12T08:28:26+00:00"
+   }
+  },
+  {
+   "message_id": "7e3b61c1dc3c61537b1b6430d86b11bc",
+   "correlation_id": "d591778c",
+   "value": {
+    "type": "inventory.reserved",
+    "order_id": 5034,
+    "item": "phone",
+    "quantity": 2,
+    "amount": 598.0,
+    "charge_key": "4bc76a8e7f0ba2ee6d1cc128f5a54d1e",
+    "occurred_at": "2026-11-12T08:28:27+00:00"
+   }
+  },
+  {
+   "message_id": "8fe938e2b265b0c4db3da1c898221909",
+   "correlation_id": "d591778c",
+   "value": {
+    "type": "payment.completed",
+    "order_id": 5034,
+    "item": "phone",
+    "quantity": 2,
+    "amount": 598.0,
+    "charge_key": "4bc76a8e7f0ba2ee6d1cc128f5a54d1e",
+    "payment_id": 900034,
+    "occurred_at": "2026-11-12T08:28:28+00:00"
+   }
+  },
+  {
+   "message_id": "c9e44889cea9ee44c6016cab53547fd3",
+   "correlation_id": "d591778c",
+   "value": {
+    "type": "shipping.scheduled",
+    "order_id": 5034,
+    "occurred_at": "2026-11-12T08:44:08+00:00"
+   }
+  },
+  {
+   "message_id": "7df14f39782a0cf82b50c1036a6d6c04",
+   "correlation_id": "3894f95d",
+   "value": {
+    "type": "order.placed",
+    "order_id": 5035,
+    "item": "chromecast",
+    "quantity": 2,
+    "amount": 78.0,
+    "charge_key": "95921432569dd51ee2a9952f122cb4bb",
+    "occurred_at": "2026-11-12T12:27:42+00:00"
+   }
+  },
+  {
+   "message_id": "f20a0a004fc2901b47cc97c26d89f380",
+   "correlation_id": "3894f95d",
+   "value": {
+    "type": "inventory.reserved",
+    "order_id": 5035,
+    "item": "chromecast",
+    "quantity": 2,
+    "amount": 78.0,
+    "charge_key": "95921432569dd51ee2a9952f122cb4bb",
+    "occurred_at": "2026-11-12T12:27:43+00:00"
+   }
+  },
+  {
+   "message_id": "948bfba2ec2c83dbeb65502175afce26",
+   "correlation_id": "3894f95d",
+   "value": {
+    "type": "payment.completed",
+    "order_id": 5035,
+    "item": "chromecast",
+    "quantity": 2,
+    "amount": 78.0,
+    "charge_key": "95921432569dd51ee2a9952f122cb4bb",
+    "payment_id": 900035,
+    "occurred_at": "2026-11-12T12:27:44+00:00"
+   }
+  },
+  {
+   "message_id": "885fc171eeadff87425165c0c520dfaf",
+   "correlation_id": "3894f95d",
+   "value": {
+    "type": "shipping.scheduled",
+    "order_id": 5035,
+    "occurred_at": "2026-11-12T12:56:05+00:00"
+   }
+  },
+  {
+   "message_id": "19858b260b33ead4e75e04a5de41f743",
+   "correlation_id": "142e8e19",
+   "value": {
+    "type": "order.placed",
+    "order_id": 5036,
+    "item": "chromecast",
+    "quantity": 2,
+    "amount": 78.0,
+    "charge_key": "9abd2b432479033aab396c96956b2cbf",
+    "occurred_at": "2026-11-12T13:31:19+00:00"
+   }
+  },
+  {
+   "message_id": "f4ebe4cb0514b926f3e7c2620627c8c0",
+   "correlation_id": "142e8e19",
+   "value": {
+    "type": "inventory.reserved",
+    "order_id": 5036,
+    "item": "chromecast",
+    "quantity": 2,
+    "amount": 78.0,
+    "charge_key": "9abd2b432479033aab396c96956b2cbf",
+    "occurred_at": "2026-11-12T13:31:20+00:00"
+   }
+  },
+  {
+   "message_id": "a4ac817fd7f64a5af8e5b024707ce561",
+   "correlation_id": "142e8e19",
+   "value": {
+    "type": "payment.completed",
+    "order_id": 5036,
+    "item": "chromecast",
+    "quantity": 2,
+    "amount": 78.0,
+    "charge_key": "9abd2b432479033aab396c96956b2cbf",
+    "payment_id": 900036,
+    "occurred_at": "2026-11-12T13:31:21+00:00"
+   }
+  },
+  {
+   "message_id": "b9269372ec04d2cb233b6a632c7504af",
+   "correlation_id": "142e8e19",
+   "value": {
+    "type": "shipping.scheduled",
+    "order_id": 5036,
+    "occurred_at": "2026-11-12T13:50:23+00:00"
+   }
+  },
+  {
+   "message_id": "eda820a9cb3869ae379f5a63cfd70fd0",
+   "correlation_id": "97ccf4c6",
+   "value": {
+    "type": "order.placed",
+    "order_id": 5037,
+    "item": "chromecast",
+    "quantity": 1,
+    "amount": 39.0,
+    "charge_key": "9e021b73d9f14ffab70d0ffe6e94a71b",
+    "occurred_at": "2026-11-12T15:09:04+00:00"
+   }
+  },
+  {
+   "message_id": "06aa7da1fc38a1c5a4b6a806d2314ffb",
+   "correlation_id": "97ccf4c6",
+   "value": {
+    "type": "inventory.reserved",
+    "order_id": 5037,
+    "item": "chromecast",
+    "quantity": 1,
+    "amount": 39.0,
+    "charge_key": "9e021b73d9f14ffab70d0ffe6e94a71b",
+    "occurred_at": "2026-11-12T15:09:05+00:00"
+   }
+  },
+  {
+   "message_id": "68304b63a4a0dcea389cf24ad6bbe219",
+   "correlation_id": "97ccf4c6",
+   "value": {
+    "type": "payment.completed",
+    "order_id": 5037,
+    "item": "chromecast",
+    "quantity": 1,
+    "amount": 39.0,
+    "charge_key": "9e021b73d9f14ffab70d0ffe6e94a71b",
+    "payment_id": 900037,
+    "occurred_at": "2026-11-12T15:09:06+00:00"
+   }
+  },
+  {
+   "message_id": "7cbd9e87dd1b6fe34387fcbf4494cf26",
+   "correlation_id": "97ccf4c6",
+   "value": {
+    "type": "shipping.scheduled",
+    "order_id": 5037,
+    "occurred_at": "2026-11-12T15:35:18+00:00"
+   }
+  },
+  {
+   "message_id": "94c75c0e22d543f8d00bfeffacb43475",
+   "correlation_id": "1015fc86",
+   "value": {
+    "type": "order.placed",
+    "order_id": 5038,
+    "item": "chromecast",
+    "quantity": 1,
+    "amount": 39.0,
+    "charge_key": "229ad5c937140276b8fbb9fbd15471a7",
+    "occurred_at": "2026-11-12T16:10:59+00:00"
+   }
+  },
+  {
+   "message_id": "d26ec75390f8a79ae047a419a843109a",
+   "correlation_id": "1015fc86",
+   "value": {
+    "type": "inventory.reserved",
+    "order_id": 5038,
+    "item": "chromecast",
+    "quantity": 1,
+    "amount": 39.0,
+    "charge_key": "229ad5c937140276b8fbb9fbd15471a7",
+    "occurred_at": "2026-11-12T16:11:00+00:00"
+   }
+  },
+  {
+   "message_id": "d21256a47b854a841d71d9ba003e79e3",
+   "correlation_id": "1015fc86",
+   "value": {
+    "type": "payment.completed",
+    "order_id": 5038,
+    "item": "chromecast",
+    "quantity": 1,
+    "amount": 39.0,
+    "charge_key": "229ad5c937140276b8fbb9fbd15471a7",
+    "payment_id": 900038,
+    "occurred_at": "2026-11-12T16:11:01+00:00"
+   }
+  },
+  {
+   "message_id": "3f4aad79c3dc8b1a1c5e0d587822fa6d",
+   "correlation_id": "1015fc86",
+   "value": {
+    "type": "shipping.scheduled",
+    "order_id": 5038,
+    "occurred_at": "2026-11-12T16:36:21+00:00"
+   }
+  },
+  {
+   "message_id": "86c389723e0aa33abd47308ba34f4106",
+   "correlation_id": "04ae5757",
+   "value": {
+    "type": "order.placed",
+    "order_id": 5039,
+    "item": "tv",
+    "quantity": 1,
+    "amount": 499.0,
+    "charge_key": "6b46702c8f4240160492ba66ca9f599e",
+    "occurred_at": "2026-11-12T16:57:00+00:00"
+   }
+  },
+  {
+   "message_id": "ebe61c02e631a64128211aed8b93c793",
+   "correlation_id": "04ae5757",
+   "value": {
+    "type": "inventory.reserved",
+    "order_id": 5039,
+    "item": "tv",
+    "quantity": 1,
+    "amount": 499.0,
+    "charge_key": "6b46702c8f4240160492ba66ca9f599e",
+    "occurred_at": "2026-11-12T16:57:01+00:00"
+   }
+  },
+  {
+   "message_id": "c17bd050c5c60fd4bb305b4a5f0e4e51",
+   "correlation_id": "04ae5757",
+   "value": {
+    "type": "payment.completed",
+    "order_id": 5039,
+    "item": "tv",
+    "quantity": 1,
+    "amount": 499.0,
+    "charge_key": "6b46702c8f4240160492ba66ca9f599e",
+    "payment_id": 900039,
+    "occurred_at": "2026-11-12T16:57:02+00:00"
+   }
+  },
+  {
+   "message_id": "324a21c811df364a2e6666726175b01d",
+   "correlation_id": "05ee46c7",
+   "value": {
+    "type": "order.placed",
+    "order_id": 5040,
+    "item": "chromecast",
+    "quantity": 1,
+    "amount": 39.0,
+    "charge_key": "39a3c6e27f136c8ab5a2e5f9edbbc14e",
+    "occurred_at": "2026-11-12T17:10:03+00:00"
+   }
+  },
+  {
+   "message_id": "266d119214ac79631def670d59a9ac71",
+   "correlation_id": "05ee46c7",
+   "value": {
+    "type": "inventory.reserved",
+    "order_id": 5040,
+    "item": "chromecast",
+    "quantity": 1,
+    "amount": 39.0,
+    "charge_key": "39a3c6e27f136c8ab5a2e5f9edbbc14e",
+    "occurred_at": "2026-11-12T17:10:04+00:00"
+   }
+  },
+  {
+   "message_id": "448327c3a5b965a85527af8ceeb1b3c2",
+   "correlation_id": "05ee46c7",
+   "value": {
+    "type": "payment.completed",
+    "order_id": 5040,
+    "item": "chromecast",
+    "quantity": 1,
+    "amount": 39.0,
+    "charge_key": "39a3c6e27f136c8ab5a2e5f9edbbc14e",
+    "payment_id": 900040,
+    "occurred_at": "2026-11-12T17:10:05+00:00"
+   }
+  },
+  {
+   "message_id": "51d764dfc7949c83e916eef9c254aa93",
+   "correlation_id": "05ee46c7",
+   "value": {
+    "type": "shipping.scheduled",
+    "order_id": 5040,
+    "occurred_at": "2026-11-12T17:16:42+00:00"
+   }
+  },
+  {
+   "message_id": "787875b9d1706bdb8d8d7036198c385a",
+   "correlation_id": "04ae5757",
+   "value": {
+    "type": "shipping.scheduled",
+    "order_id": 5039,
+    "occurred_at": "2026-11-12T17:24:23+00:00"
+   }
+  },
+  {
+   "message_id": "5f0631925dfbe82636b0674a7321d2b4",
+   "correlation_id": "b8a007c1",
+   "value": {
+    "type": "order.placed",
+    "order_id": 5041,
+    "item": "phone",
+    "quantity": 2,
+    "amount": 598.0,
+    "charge_key": "66affaaecc65ce77eeb22e2618f815d0",
+    "occurred_at": "2026-11-12T19:12:28+00:00"
+   }
+  },
+  {
+   "message_id": "eb35675c9c7631765d43d0ce9b7cd361",
+   "correlation_id": "b8a007c1",
+   "value": {
+    "type": "inventory.reserved",
+    "order_id": 5041,
+    "item": "phone",
+    "quantity": 2,
+    "amount": 598.0,
+    "charge_key": "66affaaecc65ce77eeb22e2618f815d0",
+    "occurred_at": "2026-11-12T19:12:29+00:00"
+   }
+  },
+  {
+   "message_id": "dea4a5ee4fb544dbdee53a05d9cc8068",
+   "correlation_id": "b8a007c1",
+   "value": {
+    "type": "payment.completed",
+    "order_id": 5041,
+    "item": "phone",
+    "quantity": 2,
+    "amount": 598.0,
+    "charge_key": "66affaaecc65ce77eeb22e2618f815d0",
+    "payment_id": 900041,
+    "occurred_at": "2026-11-12T19:12:30+00:00"
+   }
+  },
+  {
+   "message_id": "014e80f70c9fedbf3064cee267ad0a86",
+   "correlation_id": "b8a007c1",
+   "value": {
+    "type": "shipping.scheduled",
+    "order_id": 5041,
+    "occurred_at": "2026-11-12T19:18:00+00:00"
+   }
+  },
+  {
+   "message_id": "f8f3df4fc9cd30a5f57c107a34aec5ec",
+   "correlation_id": "1e69ff99",
+   "value": {
+    "type": "order.placed",
+    "order_id": 5042,
+    "item": "phone",
+    "quantity": 2,
+    "amount": 598.0,
+    "charge_key": "7823950add437d9b677313fa6d681322",
+    "occurred_at": "2026-11-12T19:22:15+00:00"
+   }
+  },
+  {
+   "message_id": "34bcef429601ee80e19ee34381b8c1e7",
+   "correlation_id": "1e69ff99",
+   "value": {
+    "type": "inventory.reserved",
+    "order_id": 5042,
+    "item": "phone",
+    "quantity": 2,
+    "amount": 598.0,
+    "charge_key": "7823950add437d9b677313fa6d681322",
+    "occurred_at": "2026-11-12T19:22:16+00:00"
+   }
+  },
+  {
+   "message_id": "8e33be47340c3935e69bf232e8ae6755",
+   "correlation_id": "1e69ff99",
+   "value": {
+    "type": "payment.completed",
+    "order_id": 5042,
+    "item": "phone",
+    "quantity": 2,
+    "amount": 598.0,
+    "charge_key": "7823950add437d9b677313fa6d681322",
+    "payment_id": 900042,
+    "occurred_at": "2026-11-12T19:22:17+00:00"
+   }
+  },
+  {
+   "message_id": "690865019c027ba07f2fe29c5a55cb87",
+   "correlation_id": "1e69ff99",
+   "value": {
+    "type": "shipping.scheduled",
+    "order_id": 5042,
+    "occurred_at": "2026-11-12T19:46:13+00:00"
+   }
+  },
+  {
+   "message_id": "52774f37228f32dc10d25516efc8654d",
+   "correlation_id": "33f2d74c",
+   "value": {
+    "type": "order.placed",
+    "order_id": 5043,
+    "item": "chromecast",
+    "quantity": 2,
+    "amount": 78.0,
+    "charge_key": "fd9a10c6c6e97a0c468a6f57dcb07f1e",
+    "occurred_at": "2026-11-12T19:56:15+00:00"
+   }
+  },
+  {
+   "message_id": "60443dbc5db147a7eba2e934fb061bce",
+   "correlation_id": "33f2d74c",
+   "value": {
+    "type": "inventory.reserved",
+    "order_id": 5043,
+    "item": "chromecast",
+    "quantity": 2,
+    "amount": 78.0,
+    "charge_key": "fd9a10c6c6e97a0c468a6f57dcb07f1e",
+    "occurred_at": "2026-11-12T19:56:16+00:00"
+   }
+  },
+  {
+   "message_id": "8217f30a9132a1c10f1791fdc8395125",
+   "correlation_id": "33f2d74c",
+   "value": {
+    "type": "payment.completed",
+    "order_id": 5043,
+    "item": "chromecast",
+    "quantity": 2,
+    "amount": 78.0,
+    "charge_key": "fd9a10c6c6e97a0c468a6f57dcb07f1e",
+    "payment_id": 900043,
+    "occurred_at": "2026-11-12T19:56:17+00:00"
+   }
+  },
+  {
+   "message_id": "3097e279a726a410b2b54fd54d9d7f9d",
+   "correlation_id": "33f2d74c",
+   "value": {
+    "type": "shipping.scheduled",
+    "order_id": 5043,
+    "occurred_at": "2026-11-12T20:14:07+00:00"
+   }
+  },
+  {
+   "message_id": "4df15d87adc025a9fe2f5fd4bcbbf05d",
+   "correlation_id": "01c1358e",
+   "value": {
+    "type": "order.placed",
+    "order_id": 5044,
+    "item": "chromecast",
+    "quantity": 1,
+    "amount": 39.0,
+    "charge_key": "0a43e7aaf7cea74cf62fc7b50300e36e",
+    "occurred_at": "2026-11-13T08:00:47+00:00"
+   }
+  },
+  {
+   "message_id": "d2e58f4263a30e01d11aed287aa973bb",
+   "correlation_id": "01c1358e",
+   "value": {
+    "type": "inventory.reserved",
+    "order_id": 5044,
+    "item": "chromecast",
+    "quantity": 1,
+    "amount": 39.0,
+    "charge_key": "0a43e7aaf7cea74cf62fc7b50300e36e",
+    "occurred_at": "2026-11-13T08:00:48+00:00"
+   }
+  },
+  {
+   "message_id": "c5e2351749ce12c83eb73b121f40f31a",
+   "correlation_id": "01c1358e",
+   "value": {
+    "type": "payment.completed",
+    "order_id": 5044,
+    "item": "chromecast",
+    "quantity": 1,
+    "amount": 39.0,
+    "charge_key": "0a43e7aaf7cea74cf62fc7b50300e36e",
+    "payment_id": 900044,
+    "occurred_at": "2026-11-13T08:00:49+00:00"
+   }
+  },
+  {
+   "message_id": "9cdc197922683e8d698b186583c795c2",
+   "correlation_id": "35386dda",
+   "value": {
+    "type": "order.placed",
+    "order_id": 5045,
+    "item": "tv",
+    "quantity": 1,
+    "amount": 499.0,
+    "charge_key": "f6e00598b4b7512296231fdb0e37c111",
+    "occurred_at": "2026-11-13T08:07:02+00:00"
+   }
+  },
+  {
+   "message_id": "f46fe7d4566573f41ecc0451dfb0bd04",
+   "correlation_id": "35386dda",
+   "value": {
+    "type": "inventory.reserved",
+    "order_id": 5045,
+    "item": "tv",
+    "quantity": 1,
+    "amount": 499.0,
+    "charge_key": "f6e00598b4b7512296231fdb0e37c111",
+    "occurred_at": "2026-11-13T08:07:03+00:00"
+   }
+  },
+  {
+   "message_id": "53e28cb49196f28b6f63336243955565",
+   "correlation_id": "35386dda",
+   "value": {
+    "type": "payment.completed",
+    "order_id": 5045,
+    "item": "tv",
+    "quantity": 1,
+    "amount": 499.0,
+    "charge_key": "f6e00598b4b7512296231fdb0e37c111",
+    "payment_id": 900045,
+    "occurred_at": "2026-11-13T08:07:04+00:00"
+   }
+  },
+  {
+   "message_id": "3e755ae7f848a2f41b23be7d3ac72628",
+   "correlation_id": "35386dda",
+   "value": {
+    "type": "shipping.scheduled",
+    "order_id": 5045,
+    "occurred_at": "2026-11-13T08:17:33+00:00"
+   }
+  },
+  {
+   "message_id": "4ef8f986f2b173cdfad8f0eefad53589",
+   "correlation_id": "01c1358e",
+   "value": {
+    "type": "shipping.scheduled",
+    "order_id": 5044,
+    "occurred_at": "2026-11-13T08:29:46+00:00"
+   }
+  },
+  {
+   "message_id": "e28530d77a9fbccbf6f49e971300637f",
+   "correlation_id": "2016800a",
+   "value": {
+    "type": "order.placed",
+    "order_id": 5046,
+    "item": "tv",
+    "quantity": 1,
+    "amount": 499.0,
+    "charge_key": "37066237ed9d07c2d4eb2e849d1c6ea7",
+    "occurred_at": "2026-11-13T08:49:27+00:00"
+   }
+  },
+  {
+   "message_id": "18340ec143eb75a7726f2559ca8c57b2",
+   "correlation_id": "2016800a",
+   "value": {
+    "type": "inventory.reserved",
+    "order_id": 5046,
+    "item": "tv",
+    "quantity": 1,
+    "amount": 499.0,
+    "charge_key": "37066237ed9d07c2d4eb2e849d1c6ea7",
+    "occurred_at": "2026-11-13T08:49:28+00:00"
+   }
+  },
+  {
+   "message_id": "7bddc6ee2bfff39136686fe436717c95",
+   "correlation_id": "2016800a",
+   "value": {
+    "type": "payment.completed",
+    "order_id": 5046,
+    "item": "tv",
+    "quantity": 1,
+    "amount": 499.0,
+    "charge_key": "37066237ed9d07c2d4eb2e849d1c6ea7",
+    "payment_id": 900046,
+    "occurred_at": "2026-11-13T08:49:29+00:00"
+   }
+  },
+  {
+   "message_id": "1a0597179021fd1383ead0d5d64fbcf9",
+   "correlation_id": "1cafdcf9",
+   "value": {
+    "type": "order.placed",
+    "order_id": 5047,
+    "item": "phone",
+    "quantity": 1,
+    "amount": 299.0,
+    "charge_key": "1f2adffedac092a8bb55a393e0b4c971",
+    "occurred_at": "2026-11-13T08:54:19+00:00"
+   }
+  },
+  {
+   "message_id": "5bf19f5cd378319322741d50380e4d6e",
+   "correlation_id": "1cafdcf9",
+   "value": {
+    "type": "inventory.reserved",
+    "order_id": 5047,
+    "item": "phone",
+    "quantity": 1,
+    "amount": 299.0,
+    "charge_key": "1f2adffedac092a8bb55a393e0b4c971",
+    "occurred_at": "2026-11-13T08:54:20+00:00"
+   }
+  },
+  {
+   "message_id": "3671b543a4588bd388b62052659da594",
+   "correlation_id": "1cafdcf9",
+   "value": {
+    "type": "payment.completed",
+    "order_id": 5047,
+    "item": "phone",
+    "quantity": 1,
+    "amount": 299.0,
+    "charge_key": "1f2adffedac092a8bb55a393e0b4c971",
+    "payment_id": 900047,
+    "occurred_at": "2026-11-13T08:54:21+00:00"
+   }
+  },
+  {
+   "message_id": "4ae691468623e263766d5839a917691a",
+   "correlation_id": "2016800a",
+   "value": {
+    "type": "shipping.scheduled",
+    "order_id": 5046,
+    "occurred_at": "2026-11-13T08:56:33+00:00"
+   }
+  },
+  {
+   "message_id": "e6b39b2ff6b9258365e847a6d381090c",
+   "correlation_id": "399a10e1",
+   "value": {
+    "type": "order.placed",
+    "order_id": 5048,
+    "item": "tv",
+    "quantity": 2,
+    "amount": 998.0,
+    "charge_key": "caaf8045f447ac7b2c114ab0689d416d",
+    "occurred_at": "2026-11-13T09:04:10+00:00"
+   }
+  },
+  {
+   "message_id": "e31b6b6902e7149af43f275c6f022beb",
+   "correlation_id": "399a10e1",
+   "value": {
+    "type": "inventory.reserved",
+    "order_id": 5048,
+    "item": "tv",
+    "quantity": 2,
+    "amount": 998.0,
+    "charge_key": "caaf8045f447ac7b2c114ab0689d416d",
+    "occurred_at": "2026-11-13T09:04:11+00:00"
+   }
+  },
+  {
+   "message_id": "e5efc2c7c5bc394f4e768c6be1d48192",
+   "correlation_id": "399a10e1",
+   "value": {
+    "type": "payment.completed",
+    "order_id": 5048,
+    "item": "tv",
+    "quantity": 2,
+    "amount": 998.0,
+    "charge_key": "caaf8045f447ac7b2c114ab0689d416d",
+    "payment_id": 900048,
+    "occurred_at": "2026-11-13T09:04:12+00:00"
+   }
+  },
+  {
+   "message_id": "afe37dea0ad09a9cf36f763c359d7ee0",
+   "correlation_id": "1cafdcf9",
+   "value": {
+    "type": "shipping.scheduled",
+    "order_id": 5047,
+    "occurred_at": "2026-11-13T09:08:26+00:00"
+   }
+  },
+  {
+   "message_id": "cc124919feb9a768cc20e3ea619d2adc",
+   "correlation_id": "f121aa39",
+   "value": {
+    "type": "order.placed",
+    "order_id": 5049,
+    "item": "tv",
+    "quantity": 2,
+    "amount": 998.0,
+    "charge_key": "221efbc277c0bd171de03fa7e34c79d2",
+    "occurred_at": "2026-11-13T09:31:38+00:00"
+   }
+  },
+  {
+   "message_id": "3ed5478485b9925e25c3c39be66f730e",
+   "correlation_id": "f121aa39",
+   "value": {
+    "type": "inventory.reserved",
+    "order_id": 5049,
+    "item": "tv",
+    "quantity": 2,
+    "amount": 998.0,
+    "charge_key": "221efbc277c0bd171de03fa7e34c79d2",
+    "occurred_at": "2026-11-13T09:31:39+00:00"
+   }
+  },
+  {
+   "message_id": "28d361515c5d7865c8546cad6744181a",
+   "correlation_id": "f121aa39",
+   "value": {
+    "type": "payment.completed",
+    "order_id": 5049,
+    "item": "tv",
+    "quantity": 2,
+    "amount": 998.0,
+    "charge_key": "221efbc277c0bd171de03fa7e34c79d2",
+    "payment_id": 900049,
+    "occurred_at": "2026-11-13T09:31:40+00:00"
+   }
+  },
+  {
+   "message_id": "3b49841f25e3a451dee52294cbab4e90",
+   "correlation_id": "cbcdc0fc",
+   "value": {
+    "type": "order.placed",
+    "order_id": 5050,
+    "item": "tv",
+    "quantity": 1,
+    "amount": 499.0,
+    "charge_key": "b11389a37074d7c1fa7cd9e719472134",
+    "occurred_at": "2026-11-13T11:20:05+00:00"
+   }
+  },
+  {
+   "message_id": "8f3357dc7ef1ddf2baf5c34bfcff6c89",
+   "correlation_id": "cbcdc0fc",
+   "value": {
+    "type": "inventory.reserved",
+    "order_id": 5050,
+    "item": "tv",
+    "quantity": 1,
+    "amount": 499.0,
+    "charge_key": "b11389a37074d7c1fa7cd9e719472134",
+    "occurred_at": "2026-11-13T11:20:06+00:00"
+   }
+  },
+  {
+   "message_id": "2ca2cc066036051989b6cfae3034b9d7",
+   "correlation_id": "cbcdc0fc",
+   "value": {
+    "type": "payment.completed",
+    "order_id": 5050,
+    "item": "tv",
+    "quantity": 1,
+    "amount": 499.0,
+    "charge_key": "b11389a37074d7c1fa7cd9e719472134",
+    "payment_id": 900050,
+    "occurred_at": "2026-11-13T11:20:07+00:00"
+   }
+  },
+  {
+   "message_id": "0cd5d5118e07fc912f4cea8c9fedca7d",
+   "correlation_id": "399a10e1",
+   "value": {
+    "type": "shipping.scheduled",
+    "order_id": 5048,
+    "occurred_at": "2026-11-13T13:40:05+00:00"
+   }
+  },
+  {
+   "message_id": "bd6afbea1a99276ac38b4166c8f1dd55",
+   "correlation_id": "f121aa39",
+   "value": {
+    "type": "shipping.scheduled",
+    "order_id": 5049,
+    "occurred_at": "2026-11-13T13:40:07+00:00"
+   }
+  },
+  {
+   "message_id": "1b0a2ac28e6e6ccd92e15f19ada8e227",
+   "correlation_id": "cbcdc0fc",
+   "value": {
+    "type": "shipping.scheduled",
+    "order_id": 5050,
+    "occurred_at": "2026-11-13T13:40:09+00:00"
+   }
+  },
+  {
+   "message_id": "1b4f8f9bd18ead49c6bfb86387a39926",
+   "correlation_id": "0f82466f",
+   "value": {
+    "type": "order.placed",
+    "order_id": 5051,
+    "item": "chromecast",
+    "quantity": 1,
+    "amount": 39.0,
+    "charge_key": "18da444876a167c805e83be41c3174da",
+    "occurred_at": "2026-11-13T14:32:46+00:00"
+   }
+  },
+  {
+   "message_id": "4401e57483c905965f6788b1f2d6e019",
+   "correlation_id": "0f82466f",
+   "value": {
+    "type": "inventory.reserved",
+    "order_id": 5051,
+    "item": "chromecast",
+    "quantity": 1,
+    "amount": 39.0,
+    "charge_key": "18da444876a167c805e83be41c3174da",
+    "occurred_at": "2026-11-13T14:32:47+00:00"
+   }
+  },
+  {
+   "message_id": "1fc145d88eff0f915663cce61286e6c3",
+   "correlation_id": "0f82466f",
+   "value": {
+    "type": "payment.completed",
+    "order_id": 5051,
+    "item": "chromecast",
+    "quantity": 1,
+    "amount": 39.0,
+    "charge_key": "18da444876a167c805e83be41c3174da",
+    "payment_id": 900051,
+    "occurred_at": "2026-11-13T14:32:48+00:00"
+   }
+  },
+  {
+   "message_id": "24a450741c19d35d547e0443c9a50ce3",
+   "correlation_id": "0f82466f",
+   "value": {
+    "type": "shipping.scheduled",
+    "order_id": 5051,
+    "occurred_at": "2026-11-13T14:56:00+00:00"
+   }
+  },
+  {
+   "message_id": "42e8905344f71fd3cbbd3abd27613509",
+   "correlation_id": "43787a44",
+   "value": {
+    "type": "order.placed",
+    "order_id": 5052,
+    "item": "chromecast",
+    "quantity": 1,
+    "amount": 39.0,
+    "charge_key": "25835d76f70e6aca49391b5d9397c717",
+    "occurred_at": "2026-11-13T15:52:12+00:00"
+   }
+  },
+  {
+   "message_id": "04487264e810f42707d36785394036e8",
+   "correlation_id": "43787a44",
+   "value": {
+    "type": "inventory.reserved",
+    "order_id": 5052,
+    "item": "chromecast",
+    "quantity": 1,
+    "amount": 39.0,
+    "charge_key": "25835d76f70e6aca49391b5d9397c717",
+    "occurred_at": "2026-11-13T15:52:13+00:00"
+   }
+  },
+  {
+   "message_id": "9edaf6b00cf57e0711ad708807eaaa44",
+   "correlation_id": "43787a44",
+   "value": {
+    "type": "payment.completed",
+    "order_id": 5052,
+    "item": "chromecast",
+    "quantity": 1,
+    "amount": 39.0,
+    "charge_key": "25835d76f70e6aca49391b5d9397c717",
+    "payment_id": 900052,
+    "occurred_at": "2026-11-13T15:52:14+00:00"
+   }
+  },
+  {
+   "message_id": "68ea7b8490495af1bc3395934acc3153",
+   "correlation_id": "43787a44",
+   "value": {
+    "type": "shipping.scheduled",
+    "order_id": 5052,
+    "occurred_at": "2026-11-13T15:56:19+00:00"
+   }
+  },
+  {
+   "message_id": "ccdaa6096b45030b8782394214c90656",
+   "correlation_id": "c4598f40",
+   "value": {
+    "type": "order.placed",
+    "order_id": 5053,
+    "item": "phone",
+    "quantity": 1,
+    "amount": 299.0,
+    "charge_key": "6f58eb562cbe47fbd99c3c312767d7b9",
+    "occurred_at": "2026-11-13T16:46:19+00:00"
+   }
+  },
+  {
+   "message_id": "89c97ed203025a0106b6045253f5ee40",
+   "correlation_id": "c4598f40",
+   "value": {
+    "type": "inventory.reserved",
+    "order_id": 5053,
+    "item": "phone",
+    "quantity": 1,
+    "amount": 299.0,
+    "charge_key": "6f58eb562cbe47fbd99c3c312767d7b9",
+    "occurred_at": "2026-11-13T16:46:20+00:00"
+   }
+  },
+  {
+   "message_id": "061123c32751d6dee2754081405d6206",
+   "correlation_id": "c4598f40",
+   "value": {
+    "type": "payment.completed",
+    "order_id": 5053,
+    "item": "phone",
+    "quantity": 1,
+    "amount": 299.0,
+    "charge_key": "6f58eb562cbe47fbd99c3c312767d7b9",
+    "payment_id": 900053,
+    "occurred_at": "2026-11-13T16:46:21+00:00"
+   }
+  },
+  {
+   "message_id": "705f83c371c0c4d99fa93d8b4da6e376",
+   "correlation_id": "c4598f40",
+   "value": {
+    "type": "shipping.scheduled",
+    "order_id": 5053,
+    "occurred_at": "2026-11-13T17:00:50+00:00"
+   }
+  },
+  {
+   "message_id": "5b542a3b3f5c675e19c563fe8f4919ed",
+   "correlation_id": "11412f6b",
+   "value": {
+    "type": "order.placed",
+    "order_id": 5054,
+    "item": "phone",
+    "quantity": 1,
+    "amount": 299.0,
+    "charge_key": "0a01b1b6e295e3ad583543cac9c212e6",
+    "occurred_at": "2026-11-13T18:57:14+00:00"
+   }
+  },
+  {
+   "message_id": "9d16d0d91395e7650f2e3b0615cab492",
+   "correlation_id": "11412f6b",
+   "value": {
+    "type": "inventory.reserved",
+    "order_id": 5054,
+    "item": "phone",
+    "quantity": 1,
+    "amount": 299.0,
+    "charge_key": "0a01b1b6e295e3ad583543cac9c212e6",
+    "occurred_at": "2026-11-13T18:57:15+00:00"
+   }
+  },
+  {
+   "message_id": "e1d10d215bbf6291d0f4c56077438f51",
+   "correlation_id": "11412f6b",
+   "value": {
+    "type": "payment.completed",
+    "order_id": 5054,
+    "item": "phone",
+    "quantity": 1,
+    "amount": 299.0,
+    "charge_key": "0a01b1b6e295e3ad583543cac9c212e6",
+    "payment_id": 900054,
+    "occurred_at": "2026-11-13T18:57:16+00:00"
+   }
+  },
+  {
+   "message_id": "337a9363c56d64442280873e203b3369",
+   "correlation_id": "11412f6b",
+   "value": {
+    "type": "shipping.scheduled",
+    "order_id": 5054,
+    "occurred_at": "2026-11-13T19:12:08+00:00"
+   }
+  },
+  {
+   "message_id": "4a01867922434717ab1d7c3eaee80cc4",
+   "correlation_id": "88a0c23b",
+   "value": {
+    "type": "order.placed",
+    "order_id": 5055,
+    "item": "phone",
+    "quantity": 1,
+    "amount": 299.0,
+    "charge_key": "abe26f544249521875fe47b629eafb61",
+    "occurred_at": "2026-11-13T19:13:51+00:00"
+   }
+  },
+  {
+   "message_id": "6e49d671921e0fb2d52c60c26ffd834a",
+   "correlation_id": "88a0c23b",
+   "value": {
+    "type": "inventory.reserved",
+    "order_id": 5055,
+    "item": "phone",
+    "quantity": 1,
+    "amount": 299.0,
+    "charge_key": "abe26f544249521875fe47b629eafb61",
+    "occurred_at": "2026-11-13T19:13:52+00:00"
+   }
+  },
+  {
+   "message_id": "30473ae29f4cd34ea47e7f84ad934db3",
+   "correlation_id": "88a0c23b",
+   "value": {
+    "type": "payment.completed",
+    "order_id": 5055,
+    "item": "phone",
+    "quantity": 1,
+    "amount": 299.0,
+    "charge_key": "abe26f544249521875fe47b629eafb61",
+    "payment_id": 900055,
+    "occurred_at": "2026-11-13T19:13:53+00:00"
+   }
+  },
+  {
+   "message_id": "7e05403cfaf7f9dc85c18b770d38ad2f",
+   "correlation_id": "88a0c23b",
+   "value": {
+    "type": "shipping.scheduled",
+    "order_id": 5055,
+    "occurred_at": "2026-11-13T19:22:48+00:00"
+   }
+  },
+  {
+   "message_id": "689db7c6a7adf7cf6942c7061d4c2ab2",
+   "correlation_id": "6fc31553",
+   "value": {
+    "type": "order.placed",
+    "order_id": 5056,
+    "item": "phone",
+    "quantity": 1,
+    "amount": 299.0,
+    "charge_key": "ff36e64a448155a2837ecb19cafc1958",
+    "occurred_at": "2026-11-13T19:56:40+00:00"
+   }
+  },
+  {
+   "message_id": "035bc64431c85bf7095486ca5a4b7aa4",
+   "correlation_id": "6fc31553",
+   "value": {
+    "type": "inventory.reserved",
+    "order_id": 5056,
+    "item": "phone",
+    "quantity": 1,
+    "amount": 299.0,
+    "charge_key": "ff36e64a448155a2837ecb19cafc1958",
+    "occurred_at": "2026-11-13T19:56:41+00:00"
+   }
+  },
+  {
+   "message_id": "05ae440d9b80dfa634a76c1c644bf613",
+   "correlation_id": "6fc31553",
+   "value": {
+    "type": "payment.completed",
+    "order_id": 5056,
+    "item": "phone",
+    "quantity": 1,
+    "amount": 299.0,
+    "charge_key": "ff36e64a448155a2837ecb19cafc1958",
+    "payment_id": 900056,
+    "occurred_at": "2026-11-13T19:56:42+00:00"
+   }
+  },
+  {
+   "message_id": "3eeeee7d878c4ba69a64f409b89a7688",
+   "correlation_id": "6fc31553",
+   "value": {
+    "type": "shipping.scheduled",
+    "order_id": 5056,
+    "occurred_at": "2026-11-13T20:04:21+00:00"
+   }
+  }
+ ]
+}
